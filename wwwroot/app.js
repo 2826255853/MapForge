@@ -7,6 +7,7 @@ import { unitySectionHtml, wireUnitySection, unitySceneHtml, wireUnityScene } fr
 import { addCeilingGrid, assertCeilingSupport, resizeCeilingMask, ceilingSectionHtml, wireCeilingSection } from './ceiling-traps.js';
 import { addWallGrid, assertWallSupport, resizeWallMask, wallSectionHtml, wireWallSection } from './wall-traps.js';
 import { unitySyncHtml, wireUnitySync, fetchSyncStatus, fetchSyncPreview, sendMapToUnity, setUnityTarget, resetSyncBaseline } from './unity-sync.js';
+import { STARTER_TEMPLATES, PROPERTY_PRESETS, createStarterDocument, applyPropertyPreset, inspectMap } from './workflows.js';
 
 const $ = selector => document.querySelector(selector);
 const labels = TYPE_LABELS;
@@ -30,6 +31,8 @@ const capture = () => ({ document: clone(doc), selection: [...selected] });
 const unityDialog = $('#unityDialog');
 const unitySyncDialog = $('#unitySyncDialog');
 const autosaveDialog = $('#autosaveDialog');
+const newMapDialog = $('#newMapDialog');
+const exportCheckDialog = $('#exportCheckDialog');
 const autosaveStore = createAutosaveStore({ normalizeDocument });
 let autosaveTimer = null, autosaveDirty = false, pendingAutosaveDraft = null;
 // Unity edits reuse the shared commit path, so validation, undo/redo and locked-object rules still apply.
@@ -442,10 +445,18 @@ function renderInspector() {
   }
   const blocked = states.get(node.id).locked, excluded = descendants(doc, [node.id]);
   const parentOptions = '<option value="">场景根节点</option>' + doc.objects.filter(o => !excluded.has(o.id)).map(o => `<option value="${escape(o.id)}" ${o.id === node.parentId ? 'selected' : ''}>${escape(pathFor(o))}</option>`).join('');
-  blurActiveInside(el); el.innerHTML = `<div class="inspector-heading"><strong>${escape(node.name)}</strong><button class="btn" id="focusSelection">定位 · F</button></div><div class="node-path">${escape(pathFor(node))}</div><div class="node-id">ID: ${escape(node.id)} · ${labels[node.type]}</div>${blocked ? '<p class="lock-notice">已锁定（含父级继承）。在层级中解锁后编辑。</p>' : ''}<fieldset ${blocked ? 'disabled' : ''}>${field('名称', `<input id="objName" value="${escape(node.name)}" maxlength="200">`)}${field('父级', `<select id="parentId">${parentOptions}</select>`)}<div class="eyebrow">Local Transform / 相对父级</div>${['position', 'rotation', 'scale'].map(prop => `<div class="transform-label">${{ position: '位置（米）', rotation: '旋转（度）', scale: '缩放' }[prop]}</div><div class="axis-grid">${node.transform[prop].map((value, i) => `<label>${'XYZ'[i]}<input type="number" step="any" ${prop === 'scale' ? 'min="0.01"' : ''} data-prop="${prop}" data-axis="${i}" value="${Number((prop === 'rotation' ? THREE.MathUtils.radToDeg(value) : value).toFixed(4))}"></label>`).join('')}</div>`).join('')}<div class="eyebrow">Object Properties / 对象属性</div>${field('颜色', `<input id="objColor" type="color" value="${node.color}">`)}${field('材质', `<select id="materialType"><option value="standard" ${node.material.type === 'standard' ? 'selected' : ''}>标准 / 受光照</option><option value="unlit" ${node.material.type === 'unlit' ? 'selected' : ''}>无光照</option></select>`)}${field('粗糙度', `<input id="roughness" type="number" min="0" max="1" step="any" value="${node.material.roughness}">`)}${field('金属度', `<input id="metalness" type="number" min="0" max="1" step="any" value="${node.material.metalness}">`)}${field('标签', `<input id="objTags" value="${escape(node.tags.join(', '))}" placeholder="多个标签用逗号分隔">`)}${field('Layer', `<input id="objLayer" type="number" min="0" max="31" step="1" value="${node.layer}">`)}${field('碰撞', `<input id="objCollision" type="checkbox" ${node.collision ? 'checked' : ''}>`)}${field('静态', `<input id="objStatic" type="checkbox" ${node.static ? 'checked' : ''}>`)}${field('Prefab', `<input id="objPrefab" value="${escape(node.prefabType)}" placeholder="例如 EnemySpawnPoint">`)}${field('显示分类', `<select id="objCategory"><option value="geometry" ${node.category === 'geometry' ? 'selected' : ''}>场景几何</option><option value="waypoint" ${node.category === 'waypoint' ? 'selected' : ''}>路径点</option><option value="decoration" ${node.category === 'decoration' ? 'selected' : ''}>装饰物</option></select>`)}<label class="parameters-label" for="objParameters">游戏逻辑参数（JSON 对象）</label><textarea id="objParameters" rows="6" spellcheck="false">${escape(JSON.stringify(node.parameters, null, 2))}</textarea><button class="btn" id="applyParameters">应用参数</button><button class="danger" id="deleteBtn">删除对象及子对象</button>${ceilingSectionHtml(node, escape)}${unitySectionHtml(node, doc, { escape, field })}</fieldset>`;
+  const presetField = ['cube', 'sphere', 'cylinder', 'plane'].includes(node.type)
+    ? field('应用预设', `<div class="preset-control"><select id="propertyPreset"><option value="">选择常见用途…</option>${PROPERTY_PRESETS.map(preset => `<option value="${preset.id}">${preset.label}</option>`).join('')}</select><button class="btn" id="applyPropertyPreset">应用</button></div>`)
+    : '';
+  blurActiveInside(el); el.innerHTML = `<div class="inspector-heading"><strong>${escape(node.name)}</strong><button class="btn" id="focusSelection">定位 · F</button></div><div class="node-path">${escape(pathFor(node))}</div><div class="node-id">ID: ${escape(node.id)} · ${labels[node.type]}</div>${blocked ? '<p class="lock-notice">已锁定（含父级继承）。在层级中解锁后编辑。</p>' : ''}<fieldset ${blocked ? 'disabled' : ''}>${presetField}${field('名称', `<input id="objName" value="${escape(node.name)}" maxlength="200">`)}${field('父级', `<select id="parentId">${parentOptions}</select>`)}<div class="eyebrow">Local Transform / 相对父级</div>${['position', 'rotation', 'scale'].map(prop => `<div class="transform-label">${{ position: '位置（米）', rotation: '旋转（度）', scale: '缩放' }[prop]}</div><div class="axis-grid">${node.transform[prop].map((value, i) => `<label>${'XYZ'[i]}<input type="number" step="any" ${prop === 'scale' ? 'min="0.01"' : ''} data-prop="${prop}" data-axis="${i}" value="${Number((prop === 'rotation' ? THREE.MathUtils.radToDeg(value) : value).toFixed(4))}"></label>`).join('')}</div>`).join('')}<div class="eyebrow">Object Properties / 对象属性</div>${field('颜色', `<input id="objColor" type="color" value="${node.color}">`)}${field('材质', `<select id="materialType"><option value="standard" ${node.material.type === 'standard' ? 'selected' : ''}>标准 / 受光照</option><option value="unlit" ${node.material.type === 'unlit' ? 'selected' : ''}>无光照</option></select>`)}${field('粗糙度', `<input id="roughness" type="number" min="0" max="1" step="any" value="${node.material.roughness}">`)}${field('金属度', `<input id="metalness" type="number" min="0" max="1" step="any" value="${node.material.metalness}">`)}${field('标签', `<input id="objTags" value="${escape(node.tags.join(', '))}" placeholder="多个标签用逗号分隔">`)}${field('Layer', `<input id="objLayer" type="number" min="0" max="31" step="1" value="${node.layer}">`)}${field('碰撞', `<input id="objCollision" type="checkbox" ${node.collision ? 'checked' : ''}>`)}${field('静态', `<input id="objStatic" type="checkbox" ${node.static ? 'checked' : ''}>`)}${field('Prefab', `<input id="objPrefab" value="${escape(node.prefabType)}" placeholder="例如 EnemySpawnPoint">`)}${field('显示分类', `<select id="objCategory"><option value="geometry" ${node.category === 'geometry' ? 'selected' : ''}>场景几何</option><option value="waypoint" ${node.category === 'waypoint' ? 'selected' : ''}>路径点</option><option value="decoration" ${node.category === 'decoration' ? 'selected' : ''}>装饰物</option></select>`)}<label class="parameters-label" for="objParameters">游戏逻辑参数（JSON 对象）</label><textarea id="objParameters" rows="6" spellcheck="false">${escape(JSON.stringify(node.parameters, null, 2))}</textarea><button class="btn" id="applyParameters">应用参数</button><button class="danger" id="deleteBtn">删除对象及子对象</button>${ceilingSectionHtml(node, escape)}${unitySectionHtml(node, doc, { escape, field })}</fieldset>`;
   el.querySelector('fieldset').insertAdjacentHTML('beforeend', wallSectionHtml(node, escape));
   $('#focusSelection').onclick = () => focusNodes([node.id]);
   const edit = (action, subtree = false, message = '修改已保存，可撤销') => safely(() => { assertEditable(doc, [node.id], subtree); commit(d => action(d.objects.find(o => o.id === node.id)), null, message); });
+  if ($('#applyPropertyPreset')) $('#applyPropertyPreset').onclick = () => {
+    const preset = $('#propertyPreset').value;
+    if (!preset) { notice('请选择一个属性预设。', true); return; }
+    edit(o => applyPropertyPreset(o, preset), false, `已应用“${PROPERTY_PRESETS.find(item => item.id === preset).label}”预设，可撤销`);
+  };
   $('#objName').onchange = e => edit(o => { o.name = e.target.value.trim() || o.id; });
   $('#parentId').onchange = e => { const value = e.target.value; safely(() => reparent([node.id], value || null)); $('#parentId').value = find(node.id).parentId ?? ''; };
   el.querySelectorAll('[data-prop]').forEach(input => input.onchange = () => {
@@ -518,6 +529,9 @@ function focusNodes(ids) {
   const direction = camera.position.clone().sub(controls.target).normalize(); if (!direction.lengthSq()) direction.set(1, 1, 1).normalize();
   controls.target.copy(center); camera.position.copy(center).addScaledVector(direction, distance); camera.far = Math.max(5000, distance * 4); camera.updateProjectionMatrix(); controls.update(); notice('已定位选区；隐藏对象保持隐藏，可在层级中显示。');
 }
+function resetView() {
+  controls.reset(); camera.far = 5000; camera.updateProjectionMatrix(); controls.update();
+}
 function setTool(mode) { activeTool = mode; document.querySelectorAll('.tool').forEach(b => b.classList.toggle('active', b.dataset.tool === mode)); if (mode !== 'select') gizmo.setMode(mode === 'move' ? 'translate' : mode); attachGizmo(); }
 function applySnap() { gizmo.setTranslationSnap(snapEnabled ? gridStep : null); gizmo.setRotationSnap(snapEnabled ? Math.PI / 12 : null); gizmo.setScaleSnap(snapEnabled ? 0.1 : null); }
 gizmo.addEventListener('dragging-changed', event => {
@@ -536,16 +550,44 @@ function importMapText(text) {
   let source; try { source = JSON.parse(text); } catch { throw new Error('文件不是有效的 JSON。'); }
   const next = normalizeDocument(source), before = capture(), after = { document: next, selection: [] }; const changed = history.record(before, after); restore(after); if (changed) markAutosaveDirty(); notice(`已导入 ${next.objects.length} 个对象`);
 }
-function exportMap() {
+function downloadMap() {
   const url = URL.createObjectURL(new Blob([JSON.stringify(doc, null, 2)], { type: 'application/json' })), a = document.createElement('a'); a.href = url; a.download = 'mapforge-world.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); const stats = unityStats(doc);
   writeAutosave('acknowledged');
   notice(`地图已导出：${doc.objects.length} 个对象 · Unity 组件 Prefab ${stats.linkedPrefabs} / Collider ${stats.colliders} / 天花板网格 ${stats.ceilingTrapGrids} / 墙面网格 ${stats.wallTrapGrids} / NavMesh ${stats.navMesh} / SpawnPoint ${stats.spawnPoints} / EnemyCore ${stats.enemyCores} / 路径节点 ${stats.pathNodes} / 触发器 ${stats.triggers} / 总波次 ${stats.totalWaves}`);
 }
+function renderNewMapDialog() {
+  newMapDialog.innerHTML = `<div class="dialog-panel starter-panel" role="dialog" aria-modal="true" aria-labelledby="starterTitle"><div class="dialog-head"><strong id="starterTitle">选择起步模板</strong><button class="row-action" data-close title="关闭">✕</button></div><p class="autosave-summary">选择模板会替换当前地图，可通过撤销恢复。</p><div class="starter-grid">${STARTER_TEMPLATES.map(template => `<button class="starter-option" data-template="${template.id}"><strong>${template.title}</strong><span>${template.description}</span><small>${template.count} 个对象</small></button>`).join('')}</div></div>`;
+  newMapDialog.querySelector('[data-close]').onclick = closeNewMapDialog;
+  newMapDialog.querySelectorAll('[data-template]').forEach(button => button.onclick = () => {
+    safely(() => {
+      const next = createStarterDocument(button.dataset.template);
+      commit(d => { for (const key of Object.keys(d)) delete d[key]; Object.assign(d, next); }, draft => draft.objects.filter(node => !node.parentId).map(node => node.id), `已载入“${button.querySelector('strong').textContent}”模板，可撤销`);
+      closeNewMapDialog(); if (selected.size) focusNodes([...selected]); else resetView();
+    });
+  });
+}
+function closeNewMapDialog() { newMapDialog.hidden = true; newMapDialog.replaceChildren(); }
+function openNewMapDialog() { renderNewMapDialog(); newMapDialog.hidden = false; }
+function renderExportCheck() {
+  const issues = inspectMap(doc);
+  const rows = issues.length
+    ? issues.map(issue => `<div class="preflight-issue"><span class="preflight-mark">!</span><span>${escape(issue.message)}</span>${issue.id ? `<button class="btn" data-issue="${escape(issue.id)}">定位</button>` : '<small>场景</small>'}</div>`).join('')
+    : '<p class="preflight-good">没有发现明显问题。</p>';
+  exportCheckDialog.innerHTML = `<div class="dialog-panel preflight-panel" role="dialog" aria-modal="true" aria-labelledby="preflightTitle"><div class="dialog-head"><strong id="preflightTitle">导出前检查</strong><button class="row-action" data-close title="关闭">✕</button></div><p class="autosave-summary">${issues.length ? `发现 ${issues.length} 项建议检查的问题。` : '地图结构看起来正常。'}</p><div class="preflight-list">${rows}</div><div class="sync-actions"><button class="btn primary" id="confirmExport">${issues.length ? '仍然导出' : '导出 JSON'}</button><button class="btn" data-close>返回编辑</button></div></div>`;
+  exportCheckDialog.querySelectorAll('[data-close]').forEach(button => button.onclick = closeExportCheck);
+  exportCheckDialog.querySelectorAll('[data-issue]').forEach(button => button.onclick = () => {
+    const id = button.dataset.issue;
+    closeExportCheck(); select([id]); focusNodes([id]);
+  });
+  $('#confirmExport').onclick = () => { closeExportCheck(); downloadMap(); };
+}
+function closeExportCheck() { exportCheckDialog.hidden = true; exportCheckDialog.replaceChildren(); }
+function exportMap() { renderExportCheck(); exportCheckDialog.hidden = false; }
 document.querySelectorAll('.piece').forEach(b => b.onclick = () => safely(() => add(b.dataset.type))); document.querySelectorAll('.tool').forEach(b => b.onclick = () => setTool(b.dataset.tool));
 $('#ceilingBtn').onclick = () => safely(createCeiling);
 $('#wallBtn').onclick = () => safely(createWall);
 for (const [id, action] of Object.entries({ undoBtn: undo, redoBtn: redo, copyBtn: copySelection, pasteBtn: () => pasteSelection(), arrayBtn: arrayDuplicate, alignBtn: alignSelection, folderBtn: () => add('folder'), groupBtn: groupSelection, rootBtn: () => reparent([...selected], null), focusBtn: () => focusNodes([...selected]), saveBtn: exportMap })) $(`#${id}`).onclick = () => safely(action);
-$('#newBtn').onclick = () => { const before = capture(), after = { document: normalizeDocument({ version: MAP_FORMAT_VERSION, objects: [] }), selection: [] }; const changed = history.record(before, after); restore(after); if (changed) markAutosaveDirty(); notice('已新建场景，可撤销恢复'); };
+$('#newBtn').onclick = openNewMapDialog;
 $('#importBtn').onclick = () => $('#importFile').click();
 $('#importFile').onchange = async e => { const file = e.target.files?.[0]; if (!file) return; try { importMapText(await file.text()); } catch (error) { notice(`导入失败：${error.message}`, true); } finally { e.target.value = ''; } };
 $('#playBtn').onclick = () => notice('请导出 JSON 后在 Unity 的 MapForge 菜单中导入并运行地图。');

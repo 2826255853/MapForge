@@ -8,11 +8,25 @@ const errors = []; page.on('pageerror', e => errors.push(e.message));
 const row = id => page.locator(`.object-row[data-id="${id}"]`);
 const select = id => row(id).locator('.row-name').click();
 const change = async (selector, value) => { await page.locator(selector).fill(value); await page.locator(selector).press('Tab'); };
-const download = async () => { const event = page.waitForEvent('download'); await page.locator('#saveBtn').click(); return JSON.parse(await readFile(await (await event).path(), 'utf8')); };
+const download = async () => { const event = page.waitForEvent('download'); await page.locator('#saveBtn').click(); if (await page.locator('#exportCheckDialog').isVisible()) await page.locator('#confirmExport').click(); return JSON.parse(await readFile(await (await event).path(), 'utf8')); };
 const upload = async data => { await page.locator('#importFile').setInputFiles({ name: 'test-map.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(data)) }); };
 try {
   await page.goto(process.env.MAPFORGE_URL ?? 'http://localhost:5090');
   await page.locator('#viewport canvas').waitFor();
+  await page.locator('#newBtn').click(); await page.locator('[data-template="blank"]').click();
+  await page.locator('#saveBtn').click();
+  assert.equal(await page.locator('.preflight-issue').count(), 3);
+  await page.locator('.preflight-panel [data-close]').last().click();
+  await page.locator('#newBtn').click(); await page.locator('[data-template="path"]').click();
+  let starter = await download();
+  assert.equal(starter.objects.length, 6);
+  assert.deepEqual(starter.objects.find(o => o.id === 'path_2').unity.pathNode.links, ['path_3']);
+  await select('path_2'); await page.locator('#propertyPreset').selectOption('path-end'); await page.locator('#applyPropertyPreset').click();
+  starter = await download();
+  assert.equal(starter.objects.find(o => o.id === 'path_2').unity.pathNode.role, 'end');
+  await page.locator('#undoBtn').click();
+  console.log('PASS starter templates, property presets, export checks and undo');
+  await page.locator('#newBtn').click(); await page.locator('[data-template="blank"]').click();
   await page.locator('#ceilingBtn').click();
   let ceilingDoc = await download(), ceilingNode = ceilingDoc.objects[0], ceilingGrid = ceilingNode.unity.ceilingTrapGrids[0];
   assert.equal(ceilingNode.name, '天花板'); assert.equal(ceilingNode.static, true); assert.equal(ceilingNode.collision, true);
@@ -99,7 +113,7 @@ try {
 
   await upload({ version: 2, name: 'Legacy', gameplay: { spawns: [{ id: 'spawn_a' }] }, objects: [{ type: 'cube', id: 'legacy', transform: { position: [0, 1, 0], rotation: [0, Math.PI / 2, 0], scale: [1, 1, 1] } }] });
   await select('legacy'); assert.equal(await page.locator('[data-prop=rotation][data-axis="1"]').inputValue(), '90'); assert.deepEqual((await download()).gameplay, { spawns: [{ id: 'spawn_a' }] });
-  await page.locator('#newBtn').click(); assert.equal((await download()).objects.length, 0); await page.locator('#undoBtn').click(); assert.equal((await download()).objects.length, 1);
+  await page.locator('#newBtn').click(); await page.locator('[data-template="blank"]').click(); assert.equal((await download()).objects.length, 0); await page.locator('#undoBtn').click(); assert.equal((await download()).objects.length, 1);
   console.log('PASS radians, gameplay preservation, reversible new scene');
   // An older document without the current version marker is refused, and nothing is replaced.
   const beforeUnversioned = await download();
@@ -109,7 +123,7 @@ try {
   assert.deepEqual(await download(), beforeUnversioned);
   console.log('PASS unversioned documents are rejected atomically');
 
-  await select('legacy'); await page.locator('#focusBtn').click();
+  await select('legacy'); await page.locator('#focusBtn').click(); await page.waitForTimeout(400);
   const canvas = await page.locator('#viewport canvas').boundingBox(), cx = canvas.x + canvas.width / 2, cy = canvas.y + canvas.height / 2;
   await page.mouse.click(canvas.x + 10, canvas.y + canvas.height - 60); assert.match(await page.locator('#objectCount').innerText(), /0 SELECTED/);
   await page.mouse.click(cx, cy); assert.match(await page.locator('#objectCount').innerText(), /1 SELECTED/);
