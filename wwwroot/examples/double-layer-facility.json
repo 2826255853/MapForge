@@ -71607,7 +71607,7 @@
     "position": [
      -44.5,
      2.95,
-     7.8
+     11.35
     ],
     "rotation": [
      0,
@@ -72325,7 +72325,7 @@
    "parentId": "wing-pump-hall",
    "transform": {
     "position": [
-     -48,
+     -52,
      5.24,
      3.6
     ],
@@ -72565,7 +72565,7 @@
    "parentId": "wing-pump-hall",
    "transform": {
     "position": [
-     -48,
+     -52,
      5.24,
      5.4
     ],
@@ -74127,7 +74127,7 @@
     "position": [
      45.1,
      3.76,
-     7.15
+     12.6
     ],
     "rotation": [
      0,
@@ -79600,12 +79600,12 @@
   },
   {
    "id": "wing-defense-pump-apron",
-   "name": "Cooling Yard Defense Pad",
+   "name": "West Door Defense Pad",
    "type": "cube",
    "parentId": "wing-left",
    "transform": {
     "position": [
-     -57,
+     -44,
      0.0125,
      -27
     ],
@@ -79647,7 +79647,7 @@
    "parentId": "wing-left",
    "transform": {
     "position": [
-     -57,
+     -44,
      0.039,
      -31
     ],
@@ -79687,7 +79687,7 @@
    "parentId": "wing-left",
    "transform": {
     "position": [
-     -57,
+     -44,
      0.039,
      -23
     ],
@@ -79727,7 +79727,7 @@
    "parentId": "wing-left",
    "transform": {
     "position": [
-     -61,
+     -48,
      0.039,
      -27
     ],
@@ -79767,7 +79767,7 @@
    "parentId": "wing-left",
    "transform": {
     "position": [
-     -53,
+     -40,
      0.039,
      -27
     ],
@@ -79802,14 +79802,14 @@
   },
   {
    "id": "wing-defense-pump-hall",
-   "name": "Pump Hall Defense Pad",
+   "name": "West Approach Defense Pad",
    "type": "cube",
-   "parentId": "wing-pump-hall",
+   "parentId": "wing-left",
    "transform": {
     "position": [
-     -49,
+     -47,
      0.0125,
-     13
+     7
     ],
     "rotation": [
      0,
@@ -79846,12 +79846,12 @@
    "id": "wing-defense-pump-hall-edge-z-0",
    "name": "Defense Pad Marking",
    "type": "cube",
-   "parentId": "wing-pump-hall",
+   "parentId": "wing-left",
    "transform": {
     "position": [
-     -49,
+     -47,
      0.039,
-     9
+     3
     ],
     "rotation": [
      0,
@@ -79886,12 +79886,12 @@
    "id": "wing-defense-pump-hall-edge-z-1",
    "name": "Defense Pad Marking",
    "type": "cube",
-   "parentId": "wing-pump-hall",
+   "parentId": "wing-left",
    "transform": {
     "position": [
-     -49,
+     -47,
      0.039,
-     17
+     11
     ],
     "rotation": [
      0,
@@ -79926,12 +79926,12 @@
    "id": "wing-defense-pump-hall-edge-x-0",
    "name": "Defense Pad Marking",
    "type": "cube",
-   "parentId": "wing-pump-hall",
+   "parentId": "wing-left",
    "transform": {
     "position": [
-     -53,
+     -51,
      0.039,
-     13
+     7
     ],
     "rotation": [
      0,
@@ -79966,12 +79966,12 @@
    "id": "wing-defense-pump-hall-edge-x-1",
    "name": "Defense Pad Marking",
    "type": "cube",
-   "parentId": "wing-pump-hall",
+   "parentId": "wing-left",
    "transform": {
     "position": [
-     -45,
+     -43,
      0.039,
-     13
+     7
     ],
     "rotation": [
      0,
@@ -80004,14 +80004,14 @@
   },
   {
    "id": "wing-defense-test-apron",
-   "name": "Test Yard Defense Pad",
+   "name": "East Door Defense Pad",
    "type": "cube",
    "parentId": "wing-right",
    "transform": {
     "position": [
-     64,
+     44,
      0.0125,
-     24
+     -27
     ],
     "rotation": [
      0,
@@ -80051,9 +80051,9 @@
    "parentId": "wing-right",
    "transform": {
     "position": [
-     64,
+     44,
      0.039,
-     20
+     -31
     ],
     "rotation": [
      0,
@@ -80091,9 +80091,9 @@
    "parentId": "wing-right",
    "transform": {
     "position": [
-     64,
+     44,
      0.039,
-     28
+     -23
     ],
     "rotation": [
      0,
@@ -80131,9 +80131,9 @@
    "parentId": "wing-right",
    "transform": {
     "position": [
-     60,
+     40,
      0.039,
-     24
+     -27
     ],
     "rotation": [
      0,
@@ -80171,9 +80171,211 @@
    "parentId": "wing-right",
    "transform": {
     "position": [
-     68,
+     48,
      0.039,
-     24
+     -27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     0.018,
+     8
+    ]
+   },
+   "color": "#40a4bb",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "wing-defense-workshop-hall",
+   "name": "East Approach Defense Pad",
+   "type": "cube",
+   "parentId": "wing-right",
+   "transform": {
+    "position": [
+     47,
+     0.0125,
+     7
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     8,
+     0.025,
+     8
+    ]
+   },
+   "color": "#477a7c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "defense-reservation"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "wing-defense-workshop-hall-edge-z-0",
+   "name": "Defense Pad Marking",
+   "type": "cube",
+   "parentId": "wing-right",
+   "transform": {
+    "position": [
+     47,
+     0.039,
+     3
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     8,
+     0.018,
+     0.08
+    ]
+   },
+   "color": "#40a4bb",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "wing-defense-workshop-hall-edge-z-1",
+   "name": "Defense Pad Marking",
+   "type": "cube",
+   "parentId": "wing-right",
+   "transform": {
+    "position": [
+     47,
+     0.039,
+     11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     8,
+     0.018,
+     0.08
+    ]
+   },
+   "color": "#40a4bb",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "wing-defense-workshop-hall-edge-x-0",
+   "name": "Defense Pad Marking",
+   "type": "cube",
+   "parentId": "wing-right",
+   "transform": {
+    "position": [
+     43,
+     0.039,
+     7
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     0.018,
+     8
+    ]
+   },
+   "color": "#40a4bb",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "wing-defense-workshop-hall-edge-x-1",
+   "name": "Defense Pad Marking",
+   "type": "cube",
+   "parentId": "wing-right",
+   "transform": {
+    "position": [
+     51,
+     0.039,
+     7
     ],
     "rotation": [
      0,
