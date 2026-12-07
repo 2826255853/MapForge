@@ -36072,7 +36072,7 @@
    "parentId": "facility-structure",
    "transform": {
     "position": [
-     -18,
+     -17.5,
      2.8,
      -25
     ],
@@ -36272,7 +36272,7 @@
    "parentId": "facility-structure",
    "transform": {
     "position": [
-     18,
+     17.5,
      2.8,
      -25
     ],
@@ -42276,7 +42276,7 @@
    "parentId": "pathnodes",
    "transform": {
     "position": [
-     -23,
+     -24,
      0,
      -17
     ],
@@ -42328,9 +42328,9 @@
    "parentId": "pathnodes",
    "transform": {
     "position": [
-     -20,
+     -24,
      0,
-     -13
+     -12
     ],
     "scale": [
      0.6,
@@ -42382,7 +42382,7 @@
     "position": [
      -16,
      0,
-     -9
+     -12
     ],
     "scale": [
      0.6,
@@ -42432,9 +42432,9 @@
    "parentId": "pathnodes",
    "transform": {
     "position": [
-     -10,
+     -8,
      0,
-     -7
+     -12
     ],
     "scale": [
      0.6,
@@ -42486,7 +42486,7 @@
     "position": [
      0,
      0,
-     -6
+     -12
     ],
     "scale": [
      0.6,
@@ -42952,7 +42952,7 @@
    "parentId": "pathnodes",
    "transform": {
     "position": [
-     23,
+     24,
      0,
      -17
     ],
@@ -43004,9 +43004,9 @@
    "parentId": "pathnodes",
    "transform": {
     "position": [
-     20,
+     24,
      0,
-     -13
+     -12
     ],
     "scale": [
      0.6,
@@ -43058,7 +43058,7 @@
     "position": [
      16,
      0,
-     -9
+     -12
     ],
     "scale": [
      0.6,
@@ -43108,9 +43108,9 @@
    "parentId": "pathnodes",
    "transform": {
     "position": [
-     10,
+     8,
      0,
-     -7
+     -12
     ],
     "scale": [
      0.6,
@@ -43162,7 +43162,7 @@
     "position": [
      0,
      0,
-     -6
+     -12
     ],
     "scale": [
      0.6,
