@@ -47735,6 +47735,6222 @@
    "category": "geometry"
   },
   {
+   "id": "exterior-flank-access-left-crosswalk",
+   "name": "Left Platform Crosswalk",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -38.575,
+     1.86,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     2.45,
+     0.28,
+     4.02
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-landing",
+   "name": "Left Bridge Stair Landing",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.57,
+     7.84,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.16,
+     0.28,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-walk-surface",
+   "name": "Left Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.19697,
+     4.917283,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.168911,
+     0.18,
+     2
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-01",
+   "name": "Left Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.213333,
+     1.979667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-02",
+   "name": "Left Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -36.94,
+     2.179,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-03",
+   "name": "Left Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -36.666667,
+     2.378333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-04",
+   "name": "Left Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -36.393333,
+     2.577667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-05",
+   "name": "Left Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -36.12,
+     2.777,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-06",
+   "name": "Left Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -35.846667,
+     2.976333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-07",
+   "name": "Left Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -35.573333,
+     3.175667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-08",
+   "name": "Left Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -35.3,
+     3.375,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-09",
+   "name": "Left Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -35.026667,
+     3.574333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-10",
+   "name": "Left Stair Tread 10",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.753333,
+     3.773667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-11",
+   "name": "Left Stair Tread 11",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.48,
+     3.973,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-12",
+   "name": "Left Stair Tread 12",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.206667,
+     4.172333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-13",
+   "name": "Left Stair Tread 13",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.933333,
+     4.371667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-14",
+   "name": "Left Stair Tread 14",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.66,
+     4.571,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-15",
+   "name": "Left Stair Tread 15",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.386667,
+     4.770333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-16",
+   "name": "Left Stair Tread 16",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.113333,
+     4.969667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-17",
+   "name": "Left Stair Tread 17",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -32.84,
+     5.169,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-18",
+   "name": "Left Stair Tread 18",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -32.566667,
+     5.368333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-19",
+   "name": "Left Stair Tread 19",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -32.293333,
+     5.567667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-20",
+   "name": "Left Stair Tread 20",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -32.02,
+     5.767,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-21",
+   "name": "Left Stair Tread 21",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.746667,
+     5.966333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-22",
+   "name": "Left Stair Tread 22",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.473333,
+     6.165667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-23",
+   "name": "Left Stair Tread 23",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.2,
+     6.365,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-24",
+   "name": "Left Stair Tread 24",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -30.926667,
+     6.564333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-25",
+   "name": "Left Stair Tread 25",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -30.653333,
+     6.763667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-26",
+   "name": "Left Stair Tread 26",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -30.38,
+     6.963,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-27",
+   "name": "Left Stair Tread 27",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -30.106667,
+     7.162333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-28",
+   "name": "Left Stair Tread 28",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.833333,
+     7.361667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-29",
+   "name": "Left Stair Tread 29",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.56,
+     7.561,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-tread-30",
+   "name": "Left Stair Tread 30",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.286667,
+     7.760333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-stringer",
+   "name": "Left Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     4.67,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.32,
+     0.14
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-0",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.35,
+     2.51,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-1",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -35.983333,
+     3.506667,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-2",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.616667,
+     4.503333,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-3",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     5.5,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-4",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.883333,
+     6.496667,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-5",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -30.516667,
+     7.493333,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-post-6",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.15,
+     8.49,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-handrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     6.03,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-handrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.575,
+     9.02,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-midrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     5.5,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-midrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.575,
+     8.49,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-post",
+   "name": "Left Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.18,
+     8.49,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-stringer",
+   "name": "Left Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     4.67,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.32,
+     0.14
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-0",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.35,
+     2.51,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-1",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -35.983333,
+     3.506667,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-2",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.616667,
+     4.503333,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-3",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     5.5,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-4",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.883333,
+     6.496667,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-5",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -30.516667,
+     7.493333,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-post-6",
+   "name": "Left Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.15,
+     8.49,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-handrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     6.03,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-handrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.575,
+     9.02,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-midrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -33.25,
+     5.5,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-midrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.575,
+     8.49,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-post",
+   "name": "Left Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.18,
+     8.49,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-post-0",
+   "name": "Left Crosswalk Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.74,
+     2.53,
+     -61.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-post-1",
+   "name": "Left Crosswalk Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.74,
+     2.53,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-post-2",
+   "name": "Left Crosswalk Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.74,
+     2.53,
+     -58.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-handrail",
+   "name": "Left Crosswalk Outside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.74,
+     3.04,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-midrail",
+   "name": "Left Crosswalk Outside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.74,
+     2.51,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-front-handrail",
+   "name": "Left Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.39,
+     3.04,
+     -61.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-front-midrail",
+   "name": "Left Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.39,
+     2.51,
+     -61.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-rear-handrail",
+   "name": "Left Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.39,
+     3.04,
+     -58.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-crosswalk-rear-midrail",
+   "name": "Left Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.39,
+     2.51,
+     -58.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-pier-inner-front",
+   "name": "Left Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.51,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-pier-inner-rear",
+   "name": "Left Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -37.51,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-pier-outer-front",
+   "name": "Left Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.64,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-pier-outer-rear",
+   "name": "Left Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.64,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-stair-front-pier",
+   "name": "Left Stair Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.25,
+     3.07,
+     -60.79
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     6.14,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-stair-rear-pier",
+   "name": "Left Stair Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -31.25,
+     3.07,
+     -59.21
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     6.14,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk",
+   "name": "Right Platform Crosswalk",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     38.575,
+     1.86,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     2.45,
+     0.28,
+     4.02
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-landing",
+   "name": "Right Bridge Stair Landing",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.57,
+     7.84,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.16,
+     0.28,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-walk-surface",
+   "name": "Right Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.19697,
+     4.917283,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.168911,
+     0.18,
+     2
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-01",
+   "name": "Right Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.213333,
+     1.979667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-02",
+   "name": "Right Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     36.94,
+     2.179,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-03",
+   "name": "Right Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     36.666667,
+     2.378333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-04",
+   "name": "Right Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     36.393333,
+     2.577667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-05",
+   "name": "Right Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     36.12,
+     2.777,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-06",
+   "name": "Right Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     35.846667,
+     2.976333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-07",
+   "name": "Right Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     35.573333,
+     3.175667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-08",
+   "name": "Right Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     35.3,
+     3.375,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-09",
+   "name": "Right Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     35.026667,
+     3.574333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-10",
+   "name": "Right Stair Tread 10",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.753333,
+     3.773667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-11",
+   "name": "Right Stair Tread 11",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.48,
+     3.973,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-12",
+   "name": "Right Stair Tread 12",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.206667,
+     4.172333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-13",
+   "name": "Right Stair Tread 13",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.933333,
+     4.371667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-14",
+   "name": "Right Stair Tread 14",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.66,
+     4.571,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-15",
+   "name": "Right Stair Tread 15",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.386667,
+     4.770333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-16",
+   "name": "Right Stair Tread 16",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.113333,
+     4.969667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-17",
+   "name": "Right Stair Tread 17",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     32.84,
+     5.169,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-18",
+   "name": "Right Stair Tread 18",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     32.566667,
+     5.368333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-19",
+   "name": "Right Stair Tread 19",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     32.293333,
+     5.567667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-20",
+   "name": "Right Stair Tread 20",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     32.02,
+     5.767,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-21",
+   "name": "Right Stair Tread 21",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.746667,
+     5.966333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-22",
+   "name": "Right Stair Tread 22",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.473333,
+     6.165667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-23",
+   "name": "Right Stair Tread 23",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.2,
+     6.365,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-24",
+   "name": "Right Stair Tread 24",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     30.926667,
+     6.564333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-25",
+   "name": "Right Stair Tread 25",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     30.653333,
+     6.763667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-26",
+   "name": "Right Stair Tread 26",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     30.38,
+     6.963,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-27",
+   "name": "Right Stair Tread 27",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     30.106667,
+     7.162333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-28",
+   "name": "Right Stair Tread 28",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.833333,
+     7.361667,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-29",
+   "name": "Right Stair Tread 29",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.56,
+     7.561,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-tread-30",
+   "name": "Right Stair Tread 30",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.286667,
+     7.760333,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.275333,
+     0.24,
+     2
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-stringer",
+   "name": "Right Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     4.67,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.32,
+     0.14
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-0",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.35,
+     2.51,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-1",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     35.983333,
+     3.506667,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-2",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.616667,
+     4.503333,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-3",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     5.5,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-4",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.883333,
+     6.496667,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-5",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     30.516667,
+     7.493333,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-post-6",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.15,
+     8.49,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-handrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     6.03,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-handrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.575,
+     9.02,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-midrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     5.5,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-midrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.575,
+     8.49,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-post",
+   "name": "Right Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.18,
+     8.49,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-stringer",
+   "name": "Right Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     4.67,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.32,
+     0.14
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-0",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.35,
+     2.51,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-1",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     35.983333,
+     3.506667,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-2",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.616667,
+     4.503333,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-3",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     5.5,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-4",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.883333,
+     6.496667,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-5",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     30.516667,
+     7.493333,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-post-6",
+   "name": "Right Stair Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.15,
+     8.49,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-handrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     6.03,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-handrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.575,
+     9.02,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-midrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     33.25,
+     5.5,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6301
+    ],
+    "scale": [
+     10.148911,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-midrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.575,
+     8.49,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.15,
+     0.1,
+     0.09
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-post",
+   "name": "Right Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.18,
+     8.49,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.16,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-post-0",
+   "name": "Right Crosswalk Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.74,
+     2.53,
+     -61.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-post-1",
+   "name": "Right Crosswalk Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.74,
+     2.53,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-post-2",
+   "name": "Right Crosswalk Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.74,
+     2.53,
+     -58.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-handrail",
+   "name": "Right Crosswalk Outside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.74,
+     3.04,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-midrail",
+   "name": "Right Crosswalk Outside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.74,
+     2.51,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-front-handrail",
+   "name": "Right Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.39,
+     3.04,
+     -61.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-front-midrail",
+   "name": "Right Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.39,
+     2.51,
+     -61.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-rear-handrail",
+   "name": "Right Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.39,
+     3.04,
+     -58.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-crosswalk-rear-midrail",
+   "name": "Right Crosswalk Inside Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.39,
+     2.51,
+     -58.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.09,
+     0.1,
+     1.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-pier-inner-front",
+   "name": "Right Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.51,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-pier-inner-rear",
+   "name": "Right Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     37.51,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-pier-outer-front",
+   "name": "Right Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.64,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-pier-outer-rear",
+   "name": "Right Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.64,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-stair-front-pier",
+   "name": "Right Stair Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.25,
+     3.07,
+     -60.79
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     6.14,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-stair-rear-pier",
+   "name": "Right Stair Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     31.25,
+     3.07,
+     -59.21
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     6.14,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
    "id": "exterior-flank-platform-left-outer",
    "name": "Outer Road Left Outer Defense Platform",
    "type": "cube",
