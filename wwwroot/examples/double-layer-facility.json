@@ -10068,12 +10068,12 @@
     "position": [
      -35.5,
      0.6,
-     -35
+     -32.65
     ],
     "scale": [
      1,
      1.2,
-     10
+     5.3
     ],
     "rotation": [
      0,
@@ -10108,12 +10108,12 @@
     "position": [
      35.5,
      0.6,
-     -35
+     -32.65
     ],
     "scale": [
      1,
      1.2,
-     10
+     5.3
     ],
     "rotation": [
      0,
@@ -56531,6 +56531,6726 @@
     "metalness": 0.05
    },
    "tags": [],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-walk-surface",
+   "name": "Rear Center Left Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.92768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-01",
+   "name": "Rear Center Left Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.08,
+     -35.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-02",
+   "name": "Rear Center Left Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.28,
+     -35.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-03",
+   "name": "Rear Center Left Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.48,
+     -36.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-04",
+   "name": "Rear Center Left Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.68,
+     -36.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-05",
+   "name": "Rear Center Left Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.88,
+     -36.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-06",
+   "name": "Rear Center Left Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.08,
+     -36.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-07",
+   "name": "Rear Center Left Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.28,
+     -37.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-08",
+   "name": "Rear Center Left Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.48,
+     -37.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-tread-09",
+   "name": "Rear Center Left Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.68,
+     -37.85
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-stringer-outer",
+   "name": "Rear Center Left Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-outer-rail-upper",
+   "name": "Rear Center Left Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-outer-rail-mid",
+   "name": "Rear Center Left Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-outer-post-top",
+   "name": "Rear Center Left Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-outer-post-bottom",
+   "name": "Rear Center Left Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-stringer-inner",
+   "name": "Rear Center Left Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-inner-rail-upper",
+   "name": "Rear Center Left Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-inner-rail-mid",
+   "name": "Rear Center Left Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-inner-post-top",
+   "name": "Rear Center Left Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-inner-inner-post-bottom",
+   "name": "Rear Center Left Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-walk-surface",
+   "name": "Rear Center Right Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.92768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-01",
+   "name": "Rear Center Right Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.08,
+     -35.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-02",
+   "name": "Rear Center Right Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.28,
+     -35.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-03",
+   "name": "Rear Center Right Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.48,
+     -36.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-04",
+   "name": "Rear Center Right Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.68,
+     -36.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-05",
+   "name": "Rear Center Right Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.88,
+     -36.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-06",
+   "name": "Rear Center Right Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.08,
+     -36.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-07",
+   "name": "Rear Center Right Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.28,
+     -37.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-08",
+   "name": "Rear Center Right Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.48,
+     -37.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-tread-09",
+   "name": "Rear Center Right Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.68,
+     -37.85
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-stringer-outer",
+   "name": "Rear Center Right Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-outer-rail-upper",
+   "name": "Rear Center Right Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-outer-rail-mid",
+   "name": "Rear Center Right Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-outer-post-top",
+   "name": "Rear Center Right Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-outer-post-bottom",
+   "name": "Rear Center Right Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-stringer-inner",
+   "name": "Rear Center Right Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-inner-rail-upper",
+   "name": "Rear Center Right Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-inner-rail-mid",
+   "name": "Rear Center Right Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-inner-post-top",
+   "name": "Rear Center Right Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-inner-inner-post-bottom",
+   "name": "Rear Center Right Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-walk-surface",
+   "name": "Rear Flank Left Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.92768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-01",
+   "name": "Rear Flank Left Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.08,
+     -35.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-02",
+   "name": "Rear Flank Left Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.28,
+     -35.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-03",
+   "name": "Rear Flank Left Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.48,
+     -36.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-04",
+   "name": "Rear Flank Left Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.68,
+     -36.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-05",
+   "name": "Rear Flank Left Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.88,
+     -36.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-06",
+   "name": "Rear Flank Left Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.08,
+     -36.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-07",
+   "name": "Rear Flank Left Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.28,
+     -37.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-08",
+   "name": "Rear Flank Left Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.48,
+     -37.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-tread-09",
+   "name": "Rear Flank Left Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.68,
+     -37.85
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-stringer-outer",
+   "name": "Rear Flank Left Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-outer-rail-upper",
+   "name": "Rear Flank Left Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-outer-rail-mid",
+   "name": "Rear Flank Left Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-outer-post-top",
+   "name": "Rear Flank Left Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-outer-post-bottom",
+   "name": "Rear Flank Left Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-stringer-inner",
+   "name": "Rear Flank Left Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-inner-rail-upper",
+   "name": "Rear Flank Left Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-inner-rail-mid",
+   "name": "Rear Flank Left Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-inner-post-top",
+   "name": "Rear Flank Left Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-inner-inner-post-bottom",
+   "name": "Rear Flank Left Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-walk-surface",
+   "name": "Rear Flank Right Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.92768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-01",
+   "name": "Rear Flank Right Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.08,
+     -35.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-02",
+   "name": "Rear Flank Right Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.28,
+     -35.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-03",
+   "name": "Rear Flank Right Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.48,
+     -36.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-04",
+   "name": "Rear Flank Right Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.68,
+     -36.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-05",
+   "name": "Rear Flank Right Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.88,
+     -36.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-06",
+   "name": "Rear Flank Right Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.08,
+     -36.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-07",
+   "name": "Rear Flank Right Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.28,
+     -37.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-08",
+   "name": "Rear Flank Right Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.48,
+     -37.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-tread-09",
+   "name": "Rear Flank Right Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.68,
+     -37.85
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-stringer-outer",
+   "name": "Rear Flank Right Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-outer-rail-upper",
+   "name": "Rear Flank Right Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-outer-rail-mid",
+   "name": "Rear Flank Right Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-outer-post-top",
+   "name": "Rear Flank Right Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-outer-post-bottom",
+   "name": "Rear Flank Right Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-stringer-inner",
+   "name": "Rear Flank Right Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     0.67768,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-inner-rail-upper",
+   "name": "Rear Flank Right Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     2.04038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-inner-rail-mid",
+   "name": "Rear Flank Right Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     1.51038,
+     -36.70357
+    ],
+    "rotation": [
+     0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-inner-post-top",
+   "name": "Rear Flank Right Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     1.5,
+     -37.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-inner-inner-post-bottom",
+   "name": "Rear Flank Right Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     0.575,
+     -35.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-walk-surface",
+   "name": "Front Center Left Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.92768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-01",
+   "name": "Front Center Left Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.08,
+     -84.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-02",
+   "name": "Front Center Left Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.28,
+     -84.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-03",
+   "name": "Front Center Left Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.48,
+     -83.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-04",
+   "name": "Front Center Left Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.68,
+     -83.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-05",
+   "name": "Front Center Left Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     0.88,
+     -83.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-06",
+   "name": "Front Center Left Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.08,
+     -83.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-07",
+   "name": "Front Center Left Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.28,
+     -82.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-08",
+   "name": "Front Center Left Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.48,
+     -82.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-tread-09",
+   "name": "Front Center Left Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -13.96,
+     1.68,
+     -82.15
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-stringer-outer",
+   "name": "Front Center Left Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-outer-rail-upper",
+   "name": "Front Center Left Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-outer-rail-mid",
+   "name": "Front Center Left Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-outer-post-top",
+   "name": "Front Center Left Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-outer-post-bottom",
+   "name": "Front Center Left Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.11,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-stringer-inner",
+   "name": "Front Center Left Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-inner-rail-upper",
+   "name": "Front Center Left Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-inner-rail-mid",
+   "name": "Front Center Left Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-inner-post-top",
+   "name": "Front Center Left Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-left-outer-inner-post-bottom",
+   "name": "Front Center Left Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -19.81,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-walk-surface",
+   "name": "Front Center Right Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.92768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-01",
+   "name": "Front Center Right Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.08,
+     -84.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-02",
+   "name": "Front Center Right Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.28,
+     -84.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-03",
+   "name": "Front Center Right Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.48,
+     -83.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-04",
+   "name": "Front Center Right Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.68,
+     -83.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-05",
+   "name": "Front Center Right Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     0.88,
+     -83.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-06",
+   "name": "Front Center Right Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.08,
+     -83.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-07",
+   "name": "Front Center Right Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.28,
+     -82.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-08",
+   "name": "Front Center Right Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.48,
+     -82.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-tread-09",
+   "name": "Front Center Right Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     13.96,
+     1.68,
+     -82.15
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-stringer-outer",
+   "name": "Front Center Right Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-outer-rail-upper",
+   "name": "Front Center Right Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-outer-rail-mid",
+   "name": "Front Center Right Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-outer-post-top",
+   "name": "Front Center Right Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-outer-post-bottom",
+   "name": "Front Center Right Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     19.81,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-stringer-inner",
+   "name": "Front Center Right Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-inner-rail-upper",
+   "name": "Front Center Right Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-inner-rail-mid",
+   "name": "Front Center Right Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-inner-post-top",
+   "name": "Front Center Right Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-center-right-outer-inner-post-bottom",
+   "name": "Front Center Right Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.11,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-walk-surface",
+   "name": "Front Flank Left Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.92768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-01",
+   "name": "Front Flank Left Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.08,
+     -84.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-02",
+   "name": "Front Flank Left Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.28,
+     -84.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-03",
+   "name": "Front Flank Left Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.48,
+     -83.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-04",
+   "name": "Front Flank Left Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.68,
+     -83.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-05",
+   "name": "Front Flank Left Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     0.88,
+     -83.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-06",
+   "name": "Front Flank Left Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.08,
+     -83.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-07",
+   "name": "Front Flank Left Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.28,
+     -82.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-08",
+   "name": "Front Flank Left Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.48,
+     -82.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-tread-09",
+   "name": "Front Flank Left Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.04,
+     1.68,
+     -82.15
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-stringer-outer",
+   "name": "Front Flank Left Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-outer-rail-upper",
+   "name": "Front Flank Left Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-outer-rail-mid",
+   "name": "Front Flank Left Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-outer-post-top",
+   "name": "Front Flank Left Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-outer-post-bottom",
+   "name": "Front Flank Left Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -28.19,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-stringer-inner",
+   "name": "Front Flank Left Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-inner-rail-upper",
+   "name": "Front Flank Left Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-inner-rail-mid",
+   "name": "Front Flank Left Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-inner-post-top",
+   "name": "Front Flank Left Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-left-outer-inner-post-bottom",
+   "name": "Front Flank Left Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -39.89,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-walk-surface",
+   "name": "Front Flank Right Stair Walk Surface",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.92768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.18,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": false,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-01",
+   "name": "Front Flank Right Stair Tread 01",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.08,
+     -84.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-02",
+   "name": "Front Flank Right Stair Tread 02",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.28,
+     -84.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-03",
+   "name": "Front Flank Right Stair Tread 03",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.48,
+     -83.95
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-04",
+   "name": "Front Flank Right Stair Tread 04",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.68,
+     -83.65
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-05",
+   "name": "Front Flank Right Stair Tread 05",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     0.88,
+     -83.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-06",
+   "name": "Front Flank Right Stair Tread 06",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.08,
+     -83.05
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-07",
+   "name": "Front Flank Right Stair Tread 07",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.28,
+     -82.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-08",
+   "name": "Front Flank Right Stair Tread 08",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.48,
+     -82.45
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-tread-09",
+   "name": "Front Flank Right Stair Tread 09",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.04,
+     1.68,
+     -82.15
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     11.92,
+     0.24,
+     0.3
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-stringer-outer",
+   "name": "Front Flank Right Stair Outer Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-outer-rail-upper",
+   "name": "Front Flank Right Stair Outer Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-outer-rail-mid",
+   "name": "Front Flank Right Stair Outer Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-outer-post-top",
+   "name": "Front Flank Right Stair Outer Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-outer-post-bottom",
+   "name": "Front Flank Right Stair Outer Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     39.89,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-stringer-inner",
+   "name": "Front Flank Right Stair Inner Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     0.67768,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.14,
+     0.32,
+     3.36006
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-inner-rail-upper",
+   "name": "Front Flank Right Stair Inner Upper Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     2.04038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-inner-rail-mid",
+   "name": "Front Flank Right Stair Inner Mid Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     1.51038,
+     -83.29643
+    ],
+    "rotation": [
+     -0.637549,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     3.36006
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-inner-post-top",
+   "name": "Front Flank Right Stair Inner Upper Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     1.5,
+     -82.1
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     3.0,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-stair-flank-right-outer-inner-post-bottom",
+   "name": "Front Flank Right Stair Inner Foot Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     28.19,
+     0.575,
+     -84.62
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.15,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-stair"
+   ],
    "layer": 0,
    "collision": false,
    "static": true,
