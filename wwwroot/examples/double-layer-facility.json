@@ -53951,6 +53951,1266 @@
    "category": "geometry"
   },
   {
+   "id": "exterior-platform-access-left-crosswalk",
+   "name": "Left Defense Platform Crosswalk",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -9.425,
+     1.86,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     2.45,
+     0.28,
+     4.02
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-road-post-0",
+   "name": "Left Defense Crosswalk Road Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.26,
+     2.53,
+     -61.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-road-post-1",
+   "name": "Left Defense Crosswalk Road Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.26,
+     2.53,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-road-post-2",
+   "name": "Left Defense Crosswalk Road Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.26,
+     2.53,
+     -58.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-road-handrail",
+   "name": "Left Defense Crosswalk Road Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.26,
+     3.04,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-road-midrail",
+   "name": "Left Defense Crosswalk Road Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.26,
+     2.51,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-far-post-0",
+   "name": "Left Defense Crosswalk Outer Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.61,
+     2.53,
+     -61.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-far-post-1",
+   "name": "Left Defense Crosswalk Outer Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.61,
+     2.53,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-far-post-2",
+   "name": "Left Defense Crosswalk Outer Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.61,
+     2.53,
+     -58.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-far-handrail",
+   "name": "Left Defense Crosswalk Outer Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.61,
+     3.04,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-crosswalk-far-midrail",
+   "name": "Left Defense Crosswalk Outer Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.61,
+     2.51,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-pier-road-front",
+   "name": "Left Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.36,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-pier-road-rear",
+   "name": "Left Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -8.36,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-pier-far-front",
+   "name": "Left Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.49,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-left-pier-far-rear",
+   "name": "Left Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -10.49,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk",
+   "name": "Right Defense Platform Crosswalk",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     9.425,
+     1.86,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     2.45,
+     0.28,
+     4.02
+    ]
+   },
+   "color": "#586c71",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-road-post-0",
+   "name": "Right Defense Crosswalk Road Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.26,
+     2.53,
+     -61.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-road-post-1",
+   "name": "Right Defense Crosswalk Road Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.26,
+     2.53,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-road-post-2",
+   "name": "Right Defense Crosswalk Road Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.26,
+     2.53,
+     -58.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-road-handrail",
+   "name": "Right Defense Crosswalk Road Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.26,
+     3.04,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-road-midrail",
+   "name": "Right Defense Crosswalk Road Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.26,
+     2.51,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-far-post-0",
+   "name": "Right Defense Crosswalk Outer Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.61,
+     2.53,
+     -61.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-far-post-1",
+   "name": "Right Defense Crosswalk Outer Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.61,
+     2.53,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-far-post-2",
+   "name": "Right Defense Crosswalk Outer Side Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.61,
+     2.53,
+     -58.25
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     1.15,
+     0.1
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-far-handrail",
+   "name": "Right Defense Crosswalk Outer Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.61,
+     3.04,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-crosswalk-far-midrail",
+   "name": "Right Defense Crosswalk Outer Side Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.61,
+     2.51,
+     -60.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     4.0
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-pier-road-front",
+   "name": "Right Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.36,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-pier-road-rear",
+   "name": "Right Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     8.36,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-pier-far-front",
+   "name": "Right Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.49,
+     0.86,
+     -61.73
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-platform-access-right-pier-far-rear",
+   "name": "Right Defense Crosswalk Steel Support",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     10.49,
+     0.86,
+     -58.27
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.24,
+     1.72,
+     0.24
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "defense-platform-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
    "id": "exterior-flank-platform-left-outer",
    "name": "Outer Road Left Outer Defense Platform",
    "type": "cube",
