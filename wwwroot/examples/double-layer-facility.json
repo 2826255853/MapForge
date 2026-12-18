@@ -9306,12 +9306,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     -33.0,
+     -32.01,
      3.2,
      -29.5
     ],
     "scale": [
-     6,
+     7.98,
      6.4,
      1
     ],
@@ -9346,12 +9346,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     -12.0,
+     -14,
      3.2,
      -29.5
     ],
     "scale": [
-     12,
+     11.96,
      6.4,
      1
     ],
@@ -9386,12 +9386,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     12.0,
+     14,
      3.2,
      -29.5
     ],
     "scale": [
-     12,
+     11.96,
      6.4,
      1
     ],
@@ -9426,12 +9426,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     33.0,
+     32.01,
      3.2,
      -29.5
     ],
     "scale": [
-     6,
+     7.98,
      6.4,
      1
     ],
@@ -9466,12 +9466,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     -24.0,
+     -24,
      5.7250000000000005,
      -29.5
     ],
     "scale": [
-     12,
+     8.04,
      1.35,
      1
     ],
@@ -9506,7 +9506,7 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     -29,
+     -28.18,
      2.5,
      -28.9
     ],
@@ -9546,7 +9546,7 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     -19,
+     -19.82,
      2.5,
      -28.9
     ],
@@ -9591,7 +9591,7 @@
      -28.9
     ],
     "scale": [
-     10.5,
+     8.6,
      0.16,
      0.24
     ],
@@ -9631,7 +9631,7 @@
      -28.8
     ],
     "scale": [
-     9.6,
+     7.6,
      0.65,
      0.25
     ],
@@ -9666,12 +9666,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     0.0,
+     0,
      5.975,
      -29.5
     ],
     "scale": [
-     16,
+     16.04,
      0.85,
      1
     ],
@@ -9706,7 +9706,7 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     -8,
+     -8.18,
      2.76,
      -28.9
     ],
@@ -9746,7 +9746,7 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     8,
+     8.18,
      2.76,
      -28.9
     ],
@@ -9791,7 +9791,7 @@
      -28.9
     ],
     "scale": [
-     16.5,
+     16.6,
      0.16,
      0.24
     ],
@@ -9866,12 +9866,12 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     24.0,
+     24,
      5.7250000000000005,
      -29.5
     ],
     "scale": [
-     10,
+     8.04,
      1.35,
      1
     ],
@@ -9906,7 +9906,7 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     19,
+     19.82,
      2.5,
      -28.9
     ],
@@ -9946,7 +9946,7 @@
    "parentId": "1f",
    "transform": {
     "position": [
-     29,
+     28.18,
      2.5,
      -28.9
     ],
@@ -9991,7 +9991,7 @@
      -28.9
     ],
     "scale": [
-     10.5,
+     8.6,
      0.16,
      0.24
     ],
@@ -10031,7 +10031,7 @@
      -28.8
     ],
     "scale": [
-     9.6,
+     7.6,
      0.65,
      0.25
     ],
@@ -46755,15 +46755,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-defense-left-0",
-   "name": "Exterior Defense Bay",
+   "id": "exterior-defense-left-outer",
+   "name": "Center Road Left Outer Defense Platform",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -12,
-     0.0125,
-     -78
+     -13,
+     1,
+     -72
     ],
     "rotation": [
      0,
@@ -46771,9 +46771,9 @@
      0
     ],
     "scale": [
-     8,
-     0.025,
-     8
+     10,
+     2,
+     20
     ]
    },
    "color": "#596e71",
@@ -46787,7 +46787,7 @@
     "exterior-defense"
    ],
    "layer": 0,
-   "collision": false,
+   "collision": true,
    "static": true,
    "visible": true,
    "locked": false,
@@ -46798,15 +46798,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-pad-mark-left-0--3.25",
-   "name": "Defense Bay Marking",
+   "id": "exterior-defense-left-inner",
+   "name": "Center Road Left Inner Defense Platform",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -15.25,
-     0.016,
-     -78
+     -13,
+     1,
+     -48
     ],
     "rotation": [
      0,
@@ -46814,89 +46814,9 @@
      0
     ],
     "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-left-0-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -8.75,
-     0.016,
-     -78
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-left-1",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -12,
-     0.0125,
-     -66
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
+     10,
+     2,
+     20
     ]
    },
    "color": "#596e71",
@@ -46910,7 +46830,7 @@
     "exterior-defense"
    ],
    "layer": 0,
-   "collision": false,
+   "collision": true,
    "static": true,
    "visible": true,
    "locked": false,
@@ -46921,15 +46841,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-pad-mark-left-1--3.25",
-   "name": "Defense Bay Marking",
+   "id": "exterior-defense-right-outer",
+   "name": "Center Road Right Outer Defense Platform",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -15.25,
-     0.016,
-     -66
+     13,
+     1,
+     -72
     ],
     "rotation": [
      0,
@@ -46937,89 +46857,9 @@
      0
     ],
     "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-left-1-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -8.75,
-     0.016,
-     -66
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-left-2",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -12,
-     0.0125,
-     -54
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
+     10,
+     2,
+     20
     ]
    },
    "color": "#596e71",
@@ -47033,7 +46873,7 @@
     "exterior-defense"
    ],
    "layer": 0,
-   "collision": false,
+   "collision": true,
    "static": true,
    "visible": true,
    "locked": false,
@@ -47044,15 +46884,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-pad-mark-left-2--3.25",
-   "name": "Defense Bay Marking",
+   "id": "exterior-defense-right-inner",
+   "name": "Center Road Right Inner Defense Platform",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -15.25,
-     0.016,
-     -54
+     13,
+     1,
+     -48
     ],
     "rotation": [
      0,
@@ -47060,89 +46900,9 @@
      0
     ],
     "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-left-2-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -8.75,
-     0.016,
-     -54
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-left-3",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -12,
-     0.0125,
-     -42
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
+     10,
+     2,
+     20
     ]
    },
    "color": "#596e71",
@@ -47156,579 +46916,7 @@
     "exterior-defense"
    ],
    "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-left-3--3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -15.25,
-     0.016,
-     -42
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-left-3-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -8.75,
-     0.016,
-     -42
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-right-0",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     12,
-     0.0125,
-     -78
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
-    ]
-   },
-   "color": "#596e71",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [
-    "defense-reservation",
-    "exterior-defense"
-   ],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-0--3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     8.75,
-     0.016,
-     -78
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-0-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     15.25,
-     0.016,
-     -78
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-right-1",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     12,
-     0.0125,
-     -66
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
-    ]
-   },
-   "color": "#596e71",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [
-    "defense-reservation",
-    "exterior-defense"
-   ],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-1--3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     8.75,
-     0.016,
-     -66
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-1-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     15.25,
-     0.016,
-     -66
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-right-2",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     12,
-     0.0125,
-     -54
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
-    ]
-   },
-   "color": "#596e71",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [
-    "defense-reservation",
-    "exterior-defense"
-   ],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-2--3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     8.75,
-     0.016,
-     -54
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-2-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     15.25,
-     0.016,
-     -54
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-defense-right-3",
-   "name": "Exterior Defense Bay",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     12,
-     0.0125,
-     -42
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     8,
-     0.025,
-     8
-    ]
-   },
-   "color": "#596e71",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [
-    "defense-reservation",
-    "exterior-defense"
-   ],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-3--3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     8.75,
-     0.016,
-     -42
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-pad-mark-right-3-3.25",
-   "name": "Defense Bay Marking",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     15.25,
-     0.016,
-     -42
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     0.12,
-     0.032,
-     8.4
-    ]
-   },
-   "color": "#d5b957",
-   "material": {
-    "type": "standard",
-    "roughness": 0.85,
-    "metalness": 0.05
-   },
-   "tags": [],
-   "layer": 0,
-   "collision": false,
+   "collision": true,
    "static": true,
    "visible": true,
    "locked": false,
