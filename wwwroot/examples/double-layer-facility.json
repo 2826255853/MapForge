@@ -40734,12 +40734,12 @@
     "position": [
      -24.0,
      0.008,
-     -64.0
+     -59.5
     ],
     "scale": [
      0.18,
      0.016,
-     62.0
+     53.0
     ],
     "rotation": [
      0,
@@ -41654,12 +41654,12 @@
     "position": [
      24.0,
      0.008,
-     -64.0
+     -59.5
     ],
     "scale": [
      0.18,
      0.016,
-     62.0
+     53.0
     ],
     "rotation": [
      0,
@@ -42173,8 +42173,4740 @@
    "transform": {
     "position": [
      -24,
+     -1.5,
+     -107
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
      0,
-     -96
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-00"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-00",
+   "name": "Cargo Left Tunnel Grade 00",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.5,
+     -95.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-01"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-01",
+   "name": "Cargo Left Tunnel Grade 01",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.4990625,
+     -94.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-02"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-02",
+   "name": "Cargo Left Tunnel Grade 02",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.49625,
+     -94.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-03"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-03",
+   "name": "Cargo Left Tunnel Grade 03",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.4915625,
+     -94.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-04"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-04",
+   "name": "Cargo Left Tunnel Grade 04",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.485,
+     -94.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-05"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-05",
+   "name": "Cargo Left Tunnel Grade 05",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.4765625,
+     -94.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-06"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-06",
+   "name": "Cargo Left Tunnel Grade 06",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.46625,
+     -94.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-07"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-07",
+   "name": "Cargo Left Tunnel Grade 07",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.4540625,
+     -94.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-08"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-08",
+   "name": "Cargo Left Tunnel Grade 08",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.44,
+     -94.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-09"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-09",
+   "name": "Cargo Left Tunnel Grade 09",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.4240625,
+     -94.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-10"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-10",
+   "name": "Cargo Left Tunnel Grade 10",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.40625,
+     -94.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-11",
+   "name": "Cargo Left Tunnel Grade 11",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.3875,
+     -93.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-12"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-12",
+   "name": "Cargo Left Tunnel Grade 12",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.36875,
+     -93.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-13"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-13",
+   "name": "Cargo Left Tunnel Grade 13",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.35,
+     -93.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-14",
+   "name": "Cargo Left Tunnel Grade 14",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.33125,
+     -93.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-15"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-15",
+   "name": "Cargo Left Tunnel Grade 15",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.3125,
+     -93.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-16",
+   "name": "Cargo Left Tunnel Grade 16",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.29375,
+     -93.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-17"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-17",
+   "name": "Cargo Left Tunnel Grade 17",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.275,
+     -93.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-18"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-18",
+   "name": "Cargo Left Tunnel Grade 18",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.25625,
+     -93.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-19",
+   "name": "Cargo Left Tunnel Grade 19",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.2375,
+     -93.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-20",
+   "name": "Cargo Left Tunnel Grade 20",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.21875,
+     -93.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-21"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-21",
+   "name": "Cargo Left Tunnel Grade 21",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.2,
+     -92.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-22"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-22",
+   "name": "Cargo Left Tunnel Grade 22",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.18125,
+     -92.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-23"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-23",
+   "name": "Cargo Left Tunnel Grade 23",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.1625,
+     -92.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-24"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-24",
+   "name": "Cargo Left Tunnel Grade 24",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.14375,
+     -92.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-25"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-25",
+   "name": "Cargo Left Tunnel Grade 25",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.125,
+     -92.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-26"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-26",
+   "name": "Cargo Left Tunnel Grade 26",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.10625,
+     -92.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-27"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-27",
+   "name": "Cargo Left Tunnel Grade 27",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.0875,
+     -92.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-28"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-28",
+   "name": "Cargo Left Tunnel Grade 28",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.06875,
+     -92.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-29"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-29",
+   "name": "Cargo Left Tunnel Grade 29",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.05,
+     -92.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-30"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-30",
+   "name": "Cargo Left Tunnel Grade 30",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.03125,
+     -92.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-31"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-31",
+   "name": "Cargo Left Tunnel Grade 31",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -1.0125,
+     -91.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-32"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-32",
+   "name": "Cargo Left Tunnel Grade 32",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.99375,
+     -91.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-33"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-33",
+   "name": "Cargo Left Tunnel Grade 33",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.975,
+     -91.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-34"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-34",
+   "name": "Cargo Left Tunnel Grade 34",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.95625,
+     -91.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-35"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-35",
+   "name": "Cargo Left Tunnel Grade 35",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.9375,
+     -91.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-36"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-36",
+   "name": "Cargo Left Tunnel Grade 36",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.91875,
+     -91.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-37"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-37",
+   "name": "Cargo Left Tunnel Grade 37",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.9,
+     -91.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-38"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-38",
+   "name": "Cargo Left Tunnel Grade 38",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.88125,
+     -91.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-39"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-39",
+   "name": "Cargo Left Tunnel Grade 39",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.8625,
+     -91.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-40"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-40",
+   "name": "Cargo Left Tunnel Grade 40",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.84375,
+     -91.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-41"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-41",
+   "name": "Cargo Left Tunnel Grade 41",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.825,
+     -90.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-42"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-42",
+   "name": "Cargo Left Tunnel Grade 42",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.80625,
+     -90.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-43"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-43",
+   "name": "Cargo Left Tunnel Grade 43",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.7875,
+     -90.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-44"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-44",
+   "name": "Cargo Left Tunnel Grade 44",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.76875,
+     -90.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-45"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-45",
+   "name": "Cargo Left Tunnel Grade 45",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.75,
+     -90.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-46"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-46",
+   "name": "Cargo Left Tunnel Grade 46",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.73125,
+     -90.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-47"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-47",
+   "name": "Cargo Left Tunnel Grade 47",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.7125,
+     -90.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-48"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-48",
+   "name": "Cargo Left Tunnel Grade 48",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.69375,
+     -90.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-49"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-49",
+   "name": "Cargo Left Tunnel Grade 49",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.675,
+     -90.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-50"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-50",
+   "name": "Cargo Left Tunnel Grade 50",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.65625,
+     -90.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-51"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-51",
+   "name": "Cargo Left Tunnel Grade 51",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.6375,
+     -89.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-52"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-52",
+   "name": "Cargo Left Tunnel Grade 52",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.61875,
+     -89.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-53"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-53",
+   "name": "Cargo Left Tunnel Grade 53",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.6,
+     -89.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-54"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-54",
+   "name": "Cargo Left Tunnel Grade 54",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.58125,
+     -89.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-55"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-55",
+   "name": "Cargo Left Tunnel Grade 55",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.5625,
+     -89.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-56"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-56",
+   "name": "Cargo Left Tunnel Grade 56",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.54375,
+     -89.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-57"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-57",
+   "name": "Cargo Left Tunnel Grade 57",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.525,
+     -89.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-58"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-58",
+   "name": "Cargo Left Tunnel Grade 58",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.50625,
+     -89.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-59"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-59",
+   "name": "Cargo Left Tunnel Grade 59",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.4875,
+     -89.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-60"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-60",
+   "name": "Cargo Left Tunnel Grade 60",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.46875,
+     -89.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-61"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-61",
+   "name": "Cargo Left Tunnel Grade 61",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.45,
+     -88.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-62"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-62",
+   "name": "Cargo Left Tunnel Grade 62",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.43125,
+     -88.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-63"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-63",
+   "name": "Cargo Left Tunnel Grade 63",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.4125,
+     -88.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-64"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-64",
+   "name": "Cargo Left Tunnel Grade 64",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.39375,
+     -88.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-65"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-65",
+   "name": "Cargo Left Tunnel Grade 65",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.375,
+     -88.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-66"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-66",
+   "name": "Cargo Left Tunnel Grade 66",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.35625,
+     -88.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-67"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-67",
+   "name": "Cargo Left Tunnel Grade 67",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.3375,
+     -88.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-68"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-68",
+   "name": "Cargo Left Tunnel Grade 68",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.31875,
+     -88.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-69"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-69",
+   "name": "Cargo Left Tunnel Grade 69",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.3,
+     -88.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-70"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-70",
+   "name": "Cargo Left Tunnel Grade 70",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.28125,
+     -88.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-71"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-71",
+   "name": "Cargo Left Tunnel Grade 71",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.2625,
+     -87.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-72"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-72",
+   "name": "Cargo Left Tunnel Grade 72",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.24375,
+     -87.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-73"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-73",
+   "name": "Cargo Left Tunnel Grade 73",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.225,
+     -87.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-74"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-74",
+   "name": "Cargo Left Tunnel Grade 74",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.20625,
+     -87.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-75"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-75",
+   "name": "Cargo Left Tunnel Grade 75",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.1875,
+     -87.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-76"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-76",
+   "name": "Cargo Left Tunnel Grade 76",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.16875,
+     -87.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-77"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-77",
+   "name": "Cargo Left Tunnel Grade 77",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.15,
+     -87.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-78"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-78",
+   "name": "Cargo Left Tunnel Grade 78",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.13125,
+     -87.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-79"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-79",
+   "name": "Cargo Left Tunnel Grade 79",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.1125,
+     -87.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-80"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-80",
+   "name": "Cargo Left Tunnel Grade 80",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.09375,
+     -87.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-81"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-81",
+   "name": "Cargo Left Tunnel Grade 81",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.0759375,
+     -86.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-82"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-82",
+   "name": "Cargo Left Tunnel Grade 82",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.06,
+     -86.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-83"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-83",
+   "name": "Cargo Left Tunnel Grade 83",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.0459375,
+     -86.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-84"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-84",
+   "name": "Cargo Left Tunnel Grade 84",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.03375,
+     -86.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-85"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-85",
+   "name": "Cargo Left Tunnel Grade 85",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.0234375,
+     -86.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-86"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-86",
+   "name": "Cargo Left Tunnel Grade 86",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.015,
+     -86.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-87"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-87",
+   "name": "Cargo Left Tunnel Grade 87",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.0084375,
+     -86.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-88"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-88",
+   "name": "Cargo Left Tunnel Grade 88",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.00375,
+     -86.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-89"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-89",
+   "name": "Cargo Left Tunnel Grade 89",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     -0.0009375,
+     -86.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-left-tunnel-90"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-left-tunnel-90",
+   "name": "Cargo Left Tunnel Grade 90",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     -24,
+     0,
+     -86.0
     ],
     "scale": [
      0.6,
@@ -42849,8 +47581,4740 @@
    "transform": {
     "position": [
      24,
+     -1.5,
+     -107
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
      0,
-     -96
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-00"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-00",
+   "name": "Cargo Right Tunnel Grade 00",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.5,
+     -95.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-01"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-01",
+   "name": "Cargo Right Tunnel Grade 01",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.4990625,
+     -94.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-02"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-02",
+   "name": "Cargo Right Tunnel Grade 02",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.49625,
+     -94.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-03"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-03",
+   "name": "Cargo Right Tunnel Grade 03",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.4915625,
+     -94.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-04"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-04",
+   "name": "Cargo Right Tunnel Grade 04",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.485,
+     -94.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-05"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-05",
+   "name": "Cargo Right Tunnel Grade 05",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.4765625,
+     -94.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-06"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-06",
+   "name": "Cargo Right Tunnel Grade 06",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.46625,
+     -94.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-07"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-07",
+   "name": "Cargo Right Tunnel Grade 07",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.4540625,
+     -94.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-08"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-08",
+   "name": "Cargo Right Tunnel Grade 08",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.44,
+     -94.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-09"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-09",
+   "name": "Cargo Right Tunnel Grade 09",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.4240625,
+     -94.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-10"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-10",
+   "name": "Cargo Right Tunnel Grade 10",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.40625,
+     -94.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-11",
+   "name": "Cargo Right Tunnel Grade 11",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.3875,
+     -93.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-12"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-12",
+   "name": "Cargo Right Tunnel Grade 12",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.36875,
+     -93.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-13"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-13",
+   "name": "Cargo Right Tunnel Grade 13",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.35,
+     -93.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-14",
+   "name": "Cargo Right Tunnel Grade 14",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.33125,
+     -93.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-15"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-15",
+   "name": "Cargo Right Tunnel Grade 15",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.3125,
+     -93.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-16",
+   "name": "Cargo Right Tunnel Grade 16",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.29375,
+     -93.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-17"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-17",
+   "name": "Cargo Right Tunnel Grade 17",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.275,
+     -93.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-18"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-18",
+   "name": "Cargo Right Tunnel Grade 18",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.25625,
+     -93.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-19",
+   "name": "Cargo Right Tunnel Grade 19",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.2375,
+     -93.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-20",
+   "name": "Cargo Right Tunnel Grade 20",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.21875,
+     -93.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-21"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-21",
+   "name": "Cargo Right Tunnel Grade 21",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.2,
+     -92.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-22"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-22",
+   "name": "Cargo Right Tunnel Grade 22",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.18125,
+     -92.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-23"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-23",
+   "name": "Cargo Right Tunnel Grade 23",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.1625,
+     -92.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-24"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-24",
+   "name": "Cargo Right Tunnel Grade 24",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.14375,
+     -92.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-25"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-25",
+   "name": "Cargo Right Tunnel Grade 25",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.125,
+     -92.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-26"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-26",
+   "name": "Cargo Right Tunnel Grade 26",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.10625,
+     -92.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-27"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-27",
+   "name": "Cargo Right Tunnel Grade 27",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.0875,
+     -92.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-28"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-28",
+   "name": "Cargo Right Tunnel Grade 28",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.06875,
+     -92.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-29"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-29",
+   "name": "Cargo Right Tunnel Grade 29",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.05,
+     -92.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-30"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-30",
+   "name": "Cargo Right Tunnel Grade 30",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.03125,
+     -92.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-31"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-31",
+   "name": "Cargo Right Tunnel Grade 31",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -1.0125,
+     -91.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-32"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-32",
+   "name": "Cargo Right Tunnel Grade 32",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.99375,
+     -91.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-33"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-33",
+   "name": "Cargo Right Tunnel Grade 33",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.975,
+     -91.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-34"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-34",
+   "name": "Cargo Right Tunnel Grade 34",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.95625,
+     -91.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-35"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-35",
+   "name": "Cargo Right Tunnel Grade 35",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.9375,
+     -91.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-36"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-36",
+   "name": "Cargo Right Tunnel Grade 36",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.91875,
+     -91.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-37"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-37",
+   "name": "Cargo Right Tunnel Grade 37",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.9,
+     -91.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-38"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-38",
+   "name": "Cargo Right Tunnel Grade 38",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.88125,
+     -91.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-39"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-39",
+   "name": "Cargo Right Tunnel Grade 39",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.8625,
+     -91.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-40"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-40",
+   "name": "Cargo Right Tunnel Grade 40",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.84375,
+     -91.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-41"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-41",
+   "name": "Cargo Right Tunnel Grade 41",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.825,
+     -90.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-42"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-42",
+   "name": "Cargo Right Tunnel Grade 42",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.80625,
+     -90.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-43"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-43",
+   "name": "Cargo Right Tunnel Grade 43",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.7875,
+     -90.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-44"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-44",
+   "name": "Cargo Right Tunnel Grade 44",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.76875,
+     -90.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-45"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-45",
+   "name": "Cargo Right Tunnel Grade 45",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.75,
+     -90.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-46"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-46",
+   "name": "Cargo Right Tunnel Grade 46",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.73125,
+     -90.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-47"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-47",
+   "name": "Cargo Right Tunnel Grade 47",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.7125,
+     -90.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-48"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-48",
+   "name": "Cargo Right Tunnel Grade 48",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.69375,
+     -90.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-49"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-49",
+   "name": "Cargo Right Tunnel Grade 49",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.675,
+     -90.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-50"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-50",
+   "name": "Cargo Right Tunnel Grade 50",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.65625,
+     -90.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-51"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-51",
+   "name": "Cargo Right Tunnel Grade 51",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.6375,
+     -89.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-52"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-52",
+   "name": "Cargo Right Tunnel Grade 52",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.61875,
+     -89.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-53"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-53",
+   "name": "Cargo Right Tunnel Grade 53",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.6,
+     -89.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-54"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-54",
+   "name": "Cargo Right Tunnel Grade 54",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.58125,
+     -89.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-55"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-55",
+   "name": "Cargo Right Tunnel Grade 55",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.5625,
+     -89.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-56"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-56",
+   "name": "Cargo Right Tunnel Grade 56",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.54375,
+     -89.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-57"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-57",
+   "name": "Cargo Right Tunnel Grade 57",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.525,
+     -89.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-58"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-58",
+   "name": "Cargo Right Tunnel Grade 58",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.50625,
+     -89.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-59"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-59",
+   "name": "Cargo Right Tunnel Grade 59",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.4875,
+     -89.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-60"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-60",
+   "name": "Cargo Right Tunnel Grade 60",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.46875,
+     -89.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-61"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-61",
+   "name": "Cargo Right Tunnel Grade 61",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.45,
+     -88.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-62"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-62",
+   "name": "Cargo Right Tunnel Grade 62",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.43125,
+     -88.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-63"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-63",
+   "name": "Cargo Right Tunnel Grade 63",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.4125,
+     -88.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-64"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-64",
+   "name": "Cargo Right Tunnel Grade 64",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.39375,
+     -88.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-65"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-65",
+   "name": "Cargo Right Tunnel Grade 65",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.375,
+     -88.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-66"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-66",
+   "name": "Cargo Right Tunnel Grade 66",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.35625,
+     -88.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-67"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-67",
+   "name": "Cargo Right Tunnel Grade 67",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.3375,
+     -88.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-68"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-68",
+   "name": "Cargo Right Tunnel Grade 68",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.31875,
+     -88.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-69"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-69",
+   "name": "Cargo Right Tunnel Grade 69",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.3,
+     -88.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-70"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-70",
+   "name": "Cargo Right Tunnel Grade 70",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.28125,
+     -88.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-71"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-71",
+   "name": "Cargo Right Tunnel Grade 71",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.2625,
+     -87.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-72"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-72",
+   "name": "Cargo Right Tunnel Grade 72",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.24375,
+     -87.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-73"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-73",
+   "name": "Cargo Right Tunnel Grade 73",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.225,
+     -87.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-74"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-74",
+   "name": "Cargo Right Tunnel Grade 74",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.20625,
+     -87.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-75"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-75",
+   "name": "Cargo Right Tunnel Grade 75",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.1875,
+     -87.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-76"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-76",
+   "name": "Cargo Right Tunnel Grade 76",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.16875,
+     -87.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-77"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-77",
+   "name": "Cargo Right Tunnel Grade 77",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.15,
+     -87.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-78"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-78",
+   "name": "Cargo Right Tunnel Grade 78",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.13125,
+     -87.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-79"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-79",
+   "name": "Cargo Right Tunnel Grade 79",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.1125,
+     -87.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-80"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-80",
+   "name": "Cargo Right Tunnel Grade 80",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.09375,
+     -87.0
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-81"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-81",
+   "name": "Cargo Right Tunnel Grade 81",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.0759375,
+     -86.9
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-82"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-82",
+   "name": "Cargo Right Tunnel Grade 82",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.06,
+     -86.8
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-83"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-83",
+   "name": "Cargo Right Tunnel Grade 83",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.0459375,
+     -86.7
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-84"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-84",
+   "name": "Cargo Right Tunnel Grade 84",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.03375,
+     -86.6
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-85"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-85",
+   "name": "Cargo Right Tunnel Grade 85",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.0234375,
+     -86.5
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-86"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-86",
+   "name": "Cargo Right Tunnel Grade 86",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.015,
+     -86.4
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-87"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-87",
+   "name": "Cargo Right Tunnel Grade 87",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.0084375,
+     -86.3
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-88"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-88",
+   "name": "Cargo Right Tunnel Grade 88",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.00375,
+     -86.2
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-89"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-89",
+   "name": "Cargo Right Tunnel Grade 89",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     -0.0009375,
+     -86.1
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#d5a44a",
+   "material": {
+    "type": "standard",
+    "roughness": 0.85,
+    "metalness": 0.05
+   },
+   "tags": [
+    "cargo-route"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry",
+   "unity": {
+    "pathNode": {
+     "enabled": true,
+     "role": "node",
+     "waitTime": 0,
+     "links": [
+      "route-cargo-right-tunnel-90"
+     ]
+    }
+   }
+  },
+  {
+   "id": "route-cargo-right-tunnel-90",
+   "name": "Cargo Right Tunnel Grade 90",
+   "type": "sphere",
+   "parentId": "pathnodes",
+   "transform": {
+    "position": [
+     24,
+     0,
+     -86.0
     ],
     "scale": [
      0.6,
@@ -45121,9 +54585,9 @@
    "parentId": "spawnpoints",
    "transform": {
     "position": [
-     -24.0,
-     0.08,
-     -96
+     -24,
+     -1.42,
+     -107
     ],
     "rotation": [
      0,
@@ -45275,9 +54739,9 @@
    "parentId": "spawnpoints",
    "transform": {
     "position": [
-     24.0,
-     0.08,
-     -96
+     24,
+     -1.42,
+     -107
     ],
     "rotation": [
      0,
@@ -45936,7 +55400,7 @@
     "position": [
      -28,
      0.009,
-     -68
+     -59.5
     ],
     "rotation": [
      0,
@@ -45946,7 +55410,7 @@
     "scale": [
      0.15,
      0.018,
-     70
+     53.0
     ]
    },
    "color": "#dab948",
@@ -45976,7 +55440,7 @@
     "position": [
      -20,
      0.009,
-     -68
+     -59.5
     ],
     "rotation": [
      0,
@@ -45986,7 +55450,7 @@
     "scale": [
      0.15,
      0.018,
-     70
+     53.0
     ]
    },
    "color": "#dab948",
@@ -46039,7 +55503,7 @@
    "layer": 0,
    "collision": false,
    "static": true,
-   "visible": true,
+   "visible": false,
    "locked": false,
    "collapsed": false,
    "prefabType": "",
@@ -46496,7 +55960,7 @@
     "position": [
      20,
      0.009,
-     -68
+     -59.5
     ],
     "rotation": [
      0,
@@ -46506,7 +55970,7 @@
     "scale": [
      0.15,
      0.018,
-     70
+     53.0
     ]
    },
    "color": "#dab948",
@@ -46536,7 +56000,7 @@
     "position": [
      28,
      0.009,
-     -68
+     -59.5
     ],
     "rotation": [
      0,
@@ -46546,7 +56010,7 @@
     "scale": [
      0.15,
      0.018,
-     70
+     53.0
     ]
    },
    "color": "#dab948",
@@ -46599,7 +56063,7 @@
    "layer": 0,
    "collision": false,
    "static": true,
-   "visible": true,
+   "visible": false,
    "locked": false,
    "collapsed": false,
    "prefabType": "",
@@ -56698,7 +66162,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -43.0,
+     -42.4,
      0.45,
      -103.5
     ],
@@ -56708,7 +66172,7 @@
      0
     ],
     "scale": [
-     26,
+     27.2,
      0.9,
      0.6
     ]
@@ -56738,7 +66202,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -12.0,
+     -12.6,
      0.45,
      -103.5
     ],
@@ -56748,7 +66212,7 @@
      0
     ],
     "scale": [
-     12,
+     13.2,
      0.9,
      0.6
     ]
@@ -56778,7 +66242,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     12.0,
+     12.6,
      0.45,
      -103.5
     ],
@@ -56788,7 +66252,7 @@
      0
     ],
     "scale": [
-     12,
+     13.2,
      0.9,
      0.6
     ]
@@ -56818,7 +66282,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     43.0,
+     42.4,
      0.45,
      -103.5
     ],
@@ -56828,7 +66292,7 @@
      0
     ],
     "scale": [
-     26,
+     27.2,
      0.9,
      0.6
     ]
