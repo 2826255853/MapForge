@@ -47741,7 +47741,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -39.775,
+     -39.0,
      1.86,
      -60.0
     ],
@@ -47751,9 +47751,9 @@
      0
     ],
     "scale": [
-     2.45,
+     2.0,
      0.28,
-     4.02
+     4.0
     ]
    },
    "color": "#586c71",
@@ -47783,8 +47783,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -29.77,
-     7.84,
+     -29.79,
+     7.8,
      -60.0
     ],
     "rotation": [
@@ -47793,8 +47793,8 @@
      0
     ],
     "scale": [
-     1.16,
-     0.28,
+     1.2,
+     0.36,
      2
     ]
    },
@@ -47825,17 +47825,17 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.39697,
-     4.917283,
+     -34.139392,
+     4.9192346,
      -60.0
     ],
     "rotation": [
      0,
      0,
-     0.6301
+     0.6660273
     ],
     "scale": [
-     10.168911,
+     9.6784555,
      0.18,
      2
     ]
@@ -47867,8 +47867,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.413333,
-     1.979667,
+     -37.8731667,
+     2.0729032,
      -60.0
     ],
     "rotation": [
@@ -47877,7 +47877,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -47909,8 +47909,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.14,
-     2.179,
+     -37.6195,
+     2.2658065,
      -60.0
     ],
     "rotation": [
@@ -47919,7 +47919,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -47951,8 +47951,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -37.866667,
-     2.378333,
+     -37.3658333,
+     2.4587097,
      -60.0
     ],
     "rotation": [
@@ -47961,7 +47961,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -47993,8 +47993,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -37.593333,
-     2.577667,
+     -37.1121667,
+     2.6516129,
      -60.0
     ],
     "rotation": [
@@ -48003,7 +48003,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48035,8 +48035,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -37.32,
-     2.777,
+     -36.8585,
+     2.8445161,
      -60.0
     ],
     "rotation": [
@@ -48045,7 +48045,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48077,8 +48077,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -37.046667,
-     2.976333,
+     -36.6048333,
+     3.0374194,
      -60.0
     ],
     "rotation": [
@@ -48087,7 +48087,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48119,8 +48119,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -36.773333,
-     3.175667,
+     -36.3511667,
+     3.2303226,
      -60.0
     ],
     "rotation": [
@@ -48129,7 +48129,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48161,8 +48161,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -36.5,
-     3.375,
+     -36.0975,
+     3.4232258,
      -60.0
     ],
     "rotation": [
@@ -48171,7 +48171,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48203,8 +48203,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -36.226667,
-     3.574333,
+     -35.8438333,
+     3.616129,
      -60.0
     ],
     "rotation": [
@@ -48213,7 +48213,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48245,8 +48245,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -35.953333,
-     3.773667,
+     -35.5901667,
+     3.8090323,
      -60.0
     ],
     "rotation": [
@@ -48255,7 +48255,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48287,8 +48287,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -35.68,
-     3.973,
+     -35.3365,
+     4.0019355,
      -60.0
     ],
     "rotation": [
@@ -48297,7 +48297,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48329,8 +48329,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -35.406667,
-     4.172333,
+     -35.0828333,
+     4.1948387,
      -60.0
     ],
     "rotation": [
@@ -48339,7 +48339,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48371,8 +48371,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -35.133333,
-     4.371667,
+     -34.8291667,
+     4.3877419,
      -60.0
     ],
     "rotation": [
@@ -48381,7 +48381,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48413,8 +48413,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.86,
-     4.571,
+     -34.5755,
+     4.5806452,
      -60.0
     ],
     "rotation": [
@@ -48423,7 +48423,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48455,8 +48455,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.586667,
-     4.770333,
+     -34.3218333,
+     4.7735484,
      -60.0
     ],
     "rotation": [
@@ -48465,7 +48465,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48497,8 +48497,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.313333,
-     4.969667,
+     -34.0681667,
+     4.9664516,
      -60.0
     ],
     "rotation": [
@@ -48507,7 +48507,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48539,8 +48539,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.04,
-     5.169,
+     -33.8145,
+     5.1593548,
      -60.0
     ],
     "rotation": [
@@ -48549,7 +48549,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48581,8 +48581,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -33.766667,
-     5.368333,
+     -33.5608333,
+     5.3522581,
      -60.0
     ],
     "rotation": [
@@ -48591,7 +48591,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48623,8 +48623,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -33.493333,
-     5.567667,
+     -33.3071667,
+     5.5451613,
      -60.0
     ],
     "rotation": [
@@ -48633,7 +48633,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48665,8 +48665,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -33.22,
-     5.767,
+     -33.0535,
+     5.7380645,
      -60.0
     ],
     "rotation": [
@@ -48675,7 +48675,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48707,8 +48707,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -32.946667,
-     5.966333,
+     -32.7998333,
+     5.9309677,
      -60.0
     ],
     "rotation": [
@@ -48717,7 +48717,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48749,8 +48749,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -32.673333,
-     6.165667,
+     -32.5461667,
+     6.123871,
      -60.0
     ],
     "rotation": [
@@ -48759,7 +48759,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48791,8 +48791,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -32.4,
-     6.365,
+     -32.2925,
+     6.3167742,
      -60.0
     ],
     "rotation": [
@@ -48801,7 +48801,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48833,8 +48833,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -32.126667,
-     6.564333,
+     -32.0388333,
+     6.5096774,
      -60.0
     ],
     "rotation": [
@@ -48843,7 +48843,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48875,8 +48875,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -31.853333,
-     6.763667,
+     -31.7851667,
+     6.7025806,
      -60.0
     ],
     "rotation": [
@@ -48885,7 +48885,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48917,8 +48917,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -31.58,
-     6.963,
+     -31.5315,
+     6.8954839,
      -60.0
     ],
     "rotation": [
@@ -48927,7 +48927,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -48959,8 +48959,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -31.306667,
-     7.162333,
+     -31.2778333,
+     7.0883871,
      -60.0
     ],
     "rotation": [
@@ -48969,7 +48969,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -49001,8 +49001,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -31.033333,
-     7.361667,
+     -31.0241667,
+     7.2812903,
      -60.0
     ],
     "rotation": [
@@ -49011,7 +49011,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -49043,8 +49043,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -30.76,
-     7.561,
+     -30.7705,
+     7.4741935,
      -60.0
     ],
     "rotation": [
@@ -49053,7 +49053,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -49085,8 +49085,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -30.486667,
-     7.760333,
+     -30.5168333,
+     7.6670968,
      -60.0
     ],
     "rotation": [
@@ -49095,7 +49095,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -49127,19 +49127,61 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.45,
-     4.67,
+     -34.195,
+     4.55,
      -60.89
     ],
     "rotation": [
      0,
      0,
-     0.6301
+     0.6660273
     ],
     "scale": [
-     10.148911,
-     0.32,
-     0.14
+     9.6784555,
+     0.36,
+     0.16
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-beam",
+   "name": "Left Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.725,
+     7.35,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.33,
+     0.54,
+     0.16
     ]
    },
    "color": "#37484c",
@@ -49169,8 +49211,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.55,
-     2.51,
+     -38.0,
+     2.45,
      -60.89
     ],
     "rotation": [
@@ -49180,7 +49222,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49211,8 +49253,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -37.183333,
-     3.506667,
+     -36.7316667,
+     3.4466667,
      -60.89
     ],
     "rotation": [
@@ -49222,7 +49264,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49253,8 +49295,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -35.816667,
-     4.503333,
+     -35.4633333,
+     4.4433333,
      -60.89
     ],
     "rotation": [
@@ -49264,7 +49306,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49295,8 +49337,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.45,
-     5.5,
+     -34.195,
+     5.44,
      -60.89
     ],
     "rotation": [
@@ -49306,7 +49348,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49337,8 +49379,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -33.083333,
-     6.496667,
+     -32.9266667,
+     6.4366667,
      -60.89
     ],
     "rotation": [
@@ -49348,7 +49390,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49379,8 +49421,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -31.716667,
-     7.493333,
+     -31.6583333,
+     7.4333333,
      -60.89
     ],
     "rotation": [
@@ -49390,7 +49432,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49421,8 +49463,218 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -30.35,
-     8.49,
+     -30.39,
+     8.43,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.36,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-handrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.195,
+     6.09,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-handrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.79,
+     9.08,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-midrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.195,
+     5.58,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-midrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.79,
+     8.57,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-front-landing-post",
+   "name": "Left Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.735,
+     8.52,
      -60.89
     ],
     "rotation": [
@@ -49457,183 +49709,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-flank-access-left-front-handrail",
-   "name": "Left Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -34.45,
-     6.03,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-front-landing-handrail",
-   "name": "Left Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -29.775,
-     9.02,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-front-midrail",
-   "name": "Left Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -34.45,
-     5.5,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-front-landing-midrail",
-   "name": "Left Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -29.775,
-     8.49,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-front-landing-post",
+   "id": "exterior-flank-access-left-crosswalk-front-post",
    "name": "Left Bridge Landing Rail Post",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -29.38,
-     8.49,
-     -60.89
+     -38.0,
+     2.54,
+     -61.96
     ],
     "rotation": [
      0,
@@ -49673,19 +49757,61 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.45,
-     4.67,
+     -34.195,
+     4.55,
      -59.11
     ],
     "rotation": [
      0,
      0,
-     0.6301
+     0.6660273
     ],
     "scale": [
-     10.148911,
-     0.32,
-     0.14
+     9.6784555,
+     0.36,
+     0.16
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-beam",
+   "name": "Left Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.725,
+     7.35,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.33,
+     0.54,
+     0.16
     ]
    },
    "color": "#37484c",
@@ -49715,8 +49841,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.55,
-     2.51,
+     -38.0,
+     2.45,
      -59.11
     ],
     "rotation": [
@@ -49726,7 +49852,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49757,8 +49883,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -37.183333,
-     3.506667,
+     -36.7316667,
+     3.4466667,
      -59.11
     ],
     "rotation": [
@@ -49768,7 +49894,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49799,8 +49925,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -35.816667,
-     4.503333,
+     -35.4633333,
+     4.4433333,
      -59.11
     ],
     "rotation": [
@@ -49810,7 +49936,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49841,8 +49967,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -34.45,
-     5.5,
+     -34.195,
+     5.44,
      -59.11
     ],
     "rotation": [
@@ -49852,7 +49978,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49883,8 +50009,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -33.083333,
-     6.496667,
+     -32.9266667,
+     6.4366667,
      -59.11
     ],
     "rotation": [
@@ -49894,7 +50020,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49925,8 +50051,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -31.716667,
-     7.493333,
+     -31.6583333,
+     7.4333333,
      -59.11
     ],
     "rotation": [
@@ -49936,7 +50062,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -49967,8 +50093,218 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -30.35,
-     8.49,
+     -30.39,
+     8.43,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.36,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-handrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.195,
+     6.09,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-handrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.79,
+     9.08,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-midrail",
+   "name": "Left Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -34.195,
+     5.58,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-midrail",
+   "name": "Left Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.79,
+     8.57,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-left-rear-landing-post",
+   "name": "Left Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     -29.735,
+     8.52,
      -59.11
     ],
     "rotation": [
@@ -50003,183 +50339,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-flank-access-left-rear-handrail",
-   "name": "Left Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -34.45,
-     6.03,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-rear-landing-handrail",
-   "name": "Left Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -29.775,
-     9.02,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-rear-midrail",
-   "name": "Left Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -34.45,
-     5.5,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-rear-landing-midrail",
-   "name": "Left Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     -29.775,
-     8.49,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-left-rear-landing-post",
+   "id": "exterior-flank-access-left-crosswalk-rear-post",
    "name": "Left Bridge Landing Rail Post",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -29.38,
-     8.49,
-     -59.11
+     -38.0,
+     2.54,
+     -58.04
     ],
     "rotation": [
      0,
@@ -50219,9 +50387,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.94,
-     2.53,
-     -61.75
+     -39.89,
+     2.54,
+     -61.96
     ],
     "rotation": [
      0,
@@ -50229,9 +50397,9 @@
      0
     ],
     "scale": [
-     0.1,
-     1.15,
-     0.1
+     0.08,
+     1.16,
+     0.08
     ]
    },
    "color": "#b5a064",
@@ -50261,8 +50429,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.94,
-     2.53,
+     -39.89,
+     2.54,
      -60.0
     ],
     "rotation": [
@@ -50271,9 +50439,9 @@
      0
     ],
     "scale": [
-     0.1,
-     1.15,
-     0.1
+     0.08,
+     1.16,
+     0.08
     ]
    },
    "color": "#b5a064",
@@ -50303,9 +50471,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.94,
-     2.53,
-     -58.25
+     -39.89,
+     2.54,
+     -58.04
     ],
     "rotation": [
      0,
@@ -50313,9 +50481,9 @@
      0
     ],
     "scale": [
-     0.1,
-     1.15,
-     0.1
+     0.08,
+     1.16,
+     0.08
     ]
    },
    "color": "#b5a064",
@@ -50345,8 +50513,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.94,
-     3.04,
+     -39.89,
+     3.1,
      -60.0
     ],
     "rotation": [
@@ -50355,8 +50523,8 @@
      0
     ],
     "scale": [
-     0.1,
-     0.1,
+     0.07,
+     0.07,
      4.0
     ]
    },
@@ -50387,8 +50555,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.94,
-     2.51,
+     -39.89,
+     2.59,
      -60.0
     ],
     "rotation": [
@@ -50397,8 +50565,8 @@
      0
     ],
     "scale": [
-     0.1,
-     0.1,
+     0.05,
+     0.05,
      4.0
     ]
    },
@@ -50429,9 +50597,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.59,
-     3.04,
-     -61.5
+     -38.0,
+     3.1,
+     -61.445
     ],
     "rotation": [
      0,
@@ -50439,9 +50607,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.07,
+     0.07,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -50471,9 +50639,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.59,
-     2.51,
-     -61.5
+     -38.0,
+     2.59,
+     -61.445
     ],
     "rotation": [
      0,
@@ -50481,9 +50649,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.05,
+     0.05,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -50513,9 +50681,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.59,
-     3.04,
-     -58.5
+     -38.0,
+     3.1,
+     -58.555
     ],
     "rotation": [
      0,
@@ -50523,9 +50691,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.07,
+     0.07,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -50555,9 +50723,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.59,
-     2.51,
-     -58.5
+     -38.0,
+     2.59,
+     -58.555
     ],
     "rotation": [
      0,
@@ -50565,9 +50733,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.05,
+     0.05,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -50597,7 +50765,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.71,
+     -38.16,
      0.86,
      -61.73
     ],
@@ -50639,7 +50807,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -38.71,
+     -38.16,
      0.86,
      -58.27
     ],
@@ -50681,7 +50849,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.84,
+     -39.84,
      0.86,
      -61.73
     ],
@@ -50723,7 +50891,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -40.84,
+     -39.84,
      0.86,
      -58.27
     ],
@@ -50765,9 +50933,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -32.45,
-     3.07,
-     -60.79
+     -32.9266667,
+     2.7088707,
+     -60.89
     ],
     "rotation": [
      0,
@@ -50776,7 +50944,7 @@
     ],
     "scale": [
      0.24,
-     6.14,
+     5.4177413,
      0.24
     ]
    },
@@ -50807,9 +50975,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     -32.45,
-     3.07,
-     -59.21
+     -32.9266667,
+     2.7088707,
+     -59.11
     ],
     "rotation": [
      0,
@@ -50818,7 +50986,7 @@
     ],
     "scale": [
      0.24,
-     6.14,
+     5.4177413,
      0.24
     ]
    },
@@ -50849,7 +51017,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     39.775,
+     39.0,
      1.86,
      -60.0
     ],
@@ -50859,9 +51027,9 @@
      0
     ],
     "scale": [
-     2.45,
+     2.0,
      0.28,
-     4.02
+     4.0
     ]
    },
    "color": "#586c71",
@@ -50891,8 +51059,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     29.77,
-     7.84,
+     29.79,
+     7.8,
      -60.0
     ],
     "rotation": [
@@ -50901,8 +51069,8 @@
      0
     ],
     "scale": [
-     1.16,
-     0.28,
+     1.2,
+     0.36,
      2
     ]
    },
@@ -50933,17 +51101,17 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.39697,
-     4.917283,
+     34.139392,
+     4.9192346,
      -60.0
     ],
     "rotation": [
      0,
      0,
-     -0.6301
+     -0.6660273
     ],
     "scale": [
-     10.168911,
+     9.6784555,
      0.18,
      2
     ]
@@ -50975,8 +51143,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.413333,
-     1.979667,
+     37.8731667,
+     2.0729032,
      -60.0
     ],
     "rotation": [
@@ -50985,7 +51153,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51017,8 +51185,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.14,
-     2.179,
+     37.6195,
+     2.2658065,
      -60.0
     ],
     "rotation": [
@@ -51027,7 +51195,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51059,8 +51227,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     37.866667,
-     2.378333,
+     37.3658333,
+     2.4587097,
      -60.0
     ],
     "rotation": [
@@ -51069,7 +51237,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51101,8 +51269,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     37.593333,
-     2.577667,
+     37.1121667,
+     2.6516129,
      -60.0
     ],
     "rotation": [
@@ -51111,7 +51279,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51143,8 +51311,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     37.32,
-     2.777,
+     36.8585,
+     2.8445161,
      -60.0
     ],
     "rotation": [
@@ -51153,7 +51321,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51185,8 +51353,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     37.046667,
-     2.976333,
+     36.6048333,
+     3.0374194,
      -60.0
     ],
     "rotation": [
@@ -51195,7 +51363,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51227,8 +51395,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     36.773333,
-     3.175667,
+     36.3511667,
+     3.2303226,
      -60.0
     ],
     "rotation": [
@@ -51237,7 +51405,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51269,8 +51437,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     36.5,
-     3.375,
+     36.0975,
+     3.4232258,
      -60.0
     ],
     "rotation": [
@@ -51279,7 +51447,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51311,8 +51479,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     36.226667,
-     3.574333,
+     35.8438333,
+     3.616129,
      -60.0
     ],
     "rotation": [
@@ -51321,7 +51489,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51353,8 +51521,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     35.953333,
-     3.773667,
+     35.5901667,
+     3.8090323,
      -60.0
     ],
     "rotation": [
@@ -51363,7 +51531,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51395,8 +51563,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     35.68,
-     3.973,
+     35.3365,
+     4.0019355,
      -60.0
     ],
     "rotation": [
@@ -51405,7 +51573,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51437,8 +51605,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     35.406667,
-     4.172333,
+     35.0828333,
+     4.1948387,
      -60.0
     ],
     "rotation": [
@@ -51447,7 +51615,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51479,8 +51647,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     35.133333,
-     4.371667,
+     34.8291667,
+     4.3877419,
      -60.0
     ],
     "rotation": [
@@ -51489,7 +51657,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51521,8 +51689,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.86,
-     4.571,
+     34.5755,
+     4.5806452,
      -60.0
     ],
     "rotation": [
@@ -51531,7 +51699,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51563,8 +51731,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.586667,
-     4.770333,
+     34.3218333,
+     4.7735484,
      -60.0
     ],
     "rotation": [
@@ -51573,7 +51741,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51605,8 +51773,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.313333,
-     4.969667,
+     34.0681667,
+     4.9664516,
      -60.0
     ],
     "rotation": [
@@ -51615,7 +51783,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51647,8 +51815,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.04,
-     5.169,
+     33.8145,
+     5.1593548,
      -60.0
     ],
     "rotation": [
@@ -51657,7 +51825,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51689,8 +51857,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     33.766667,
-     5.368333,
+     33.5608333,
+     5.3522581,
      -60.0
     ],
     "rotation": [
@@ -51699,7 +51867,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51731,8 +51899,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     33.493333,
-     5.567667,
+     33.3071667,
+     5.5451613,
      -60.0
     ],
     "rotation": [
@@ -51741,7 +51909,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51773,8 +51941,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     33.22,
-     5.767,
+     33.0535,
+     5.7380645,
      -60.0
     ],
     "rotation": [
@@ -51783,7 +51951,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51815,8 +51983,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     32.946667,
-     5.966333,
+     32.7998333,
+     5.9309677,
      -60.0
     ],
     "rotation": [
@@ -51825,7 +51993,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51857,8 +52025,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     32.673333,
-     6.165667,
+     32.5461667,
+     6.123871,
      -60.0
     ],
     "rotation": [
@@ -51867,7 +52035,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51899,8 +52067,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     32.4,
-     6.365,
+     32.2925,
+     6.3167742,
      -60.0
     ],
     "rotation": [
@@ -51909,7 +52077,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51941,8 +52109,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     32.126667,
-     6.564333,
+     32.0388333,
+     6.5096774,
      -60.0
     ],
     "rotation": [
@@ -51951,7 +52119,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -51983,8 +52151,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     31.853333,
-     6.763667,
+     31.7851667,
+     6.7025806,
      -60.0
     ],
     "rotation": [
@@ -51993,7 +52161,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -52025,8 +52193,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     31.58,
-     6.963,
+     31.5315,
+     6.8954839,
      -60.0
     ],
     "rotation": [
@@ -52035,7 +52203,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -52067,8 +52235,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     31.306667,
-     7.162333,
+     31.2778333,
+     7.0883871,
      -60.0
     ],
     "rotation": [
@@ -52077,7 +52245,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -52109,8 +52277,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     31.033333,
-     7.361667,
+     31.0241667,
+     7.2812903,
      -60.0
     ],
     "rotation": [
@@ -52119,7 +52287,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -52151,8 +52319,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     30.76,
-     7.561,
+     30.7705,
+     7.4741935,
      -60.0
     ],
     "rotation": [
@@ -52161,7 +52329,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -52193,8 +52361,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     30.486667,
-     7.760333,
+     30.5168333,
+     7.6670968,
      -60.0
     ],
     "rotation": [
@@ -52203,7 +52371,7 @@
      0
     ],
     "scale": [
-     0.275333,
+     0.2536667,
      0.24,
      2
     ]
@@ -52235,19 +52403,61 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.45,
-     4.67,
+     34.195,
+     4.55,
      -60.89
     ],
     "rotation": [
      0,
      0,
-     -0.6301
+     -0.6660273
     ],
     "scale": [
-     10.148911,
-     0.32,
-     0.14
+     9.6784555,
+     0.36,
+     0.16
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-beam",
+   "name": "Right Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.725,
+     7.35,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.33,
+     0.54,
+     0.16
     ]
    },
    "color": "#37484c",
@@ -52277,8 +52487,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.55,
-     2.51,
+     38.0,
+     2.45,
      -60.89
     ],
     "rotation": [
@@ -52288,7 +52498,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52319,8 +52529,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     37.183333,
-     3.506667,
+     36.7316667,
+     3.4466667,
      -60.89
     ],
     "rotation": [
@@ -52330,7 +52540,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52361,8 +52571,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     35.816667,
-     4.503333,
+     35.4633333,
+     4.4433333,
      -60.89
     ],
     "rotation": [
@@ -52372,7 +52582,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52403,8 +52613,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.45,
-     5.5,
+     34.195,
+     5.44,
      -60.89
     ],
     "rotation": [
@@ -52414,7 +52624,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52445,8 +52655,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     33.083333,
-     6.496667,
+     32.9266667,
+     6.4366667,
      -60.89
     ],
     "rotation": [
@@ -52456,7 +52666,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52487,8 +52697,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     31.716667,
-     7.493333,
+     31.6583333,
+     7.4333333,
      -60.89
     ],
     "rotation": [
@@ -52498,7 +52708,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52529,8 +52739,218 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     30.35,
-     8.49,
+     30.39,
+     8.43,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.36,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-handrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.195,
+     6.09,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-handrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.79,
+     9.08,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-midrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.195,
+     5.58,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-midrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.79,
+     8.57,
+     -60.89
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-front-landing-post",
+   "name": "Right Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.735,
+     8.52,
      -60.89
     ],
     "rotation": [
@@ -52565,183 +52985,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-flank-access-right-front-handrail",
-   "name": "Right Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     34.45,
-     6.03,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     -0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-front-landing-handrail",
-   "name": "Right Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     29.775,
-     9.02,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-front-midrail",
-   "name": "Right Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     34.45,
-     5.5,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     -0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-front-landing-midrail",
-   "name": "Right Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     29.775,
-     8.49,
-     -60.89
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-front-landing-post",
+   "id": "exterior-flank-access-right-crosswalk-front-post",
    "name": "Right Bridge Landing Rail Post",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     29.38,
-     8.49,
-     -60.89
+     38.0,
+     2.54,
+     -61.96
     ],
     "rotation": [
      0,
@@ -52781,19 +53033,61 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.45,
-     4.67,
+     34.195,
+     4.55,
      -59.11
     ],
     "rotation": [
      0,
      0,
-     -0.6301
+     -0.6660273
     ],
     "scale": [
-     10.148911,
-     0.32,
-     0.14
+     9.6784555,
+     0.36,
+     0.16
+    ]
+   },
+   "color": "#37484c",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-beam",
+   "name": "Right Stair Stringer",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.725,
+     7.35,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.33,
+     0.54,
+     0.16
     ]
    },
    "color": "#37484c",
@@ -52823,8 +53117,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.55,
-     2.51,
+     38.0,
+     2.45,
      -59.11
     ],
     "rotation": [
@@ -52834,7 +53128,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52865,8 +53159,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     37.183333,
-     3.506667,
+     36.7316667,
+     3.4466667,
      -59.11
     ],
     "rotation": [
@@ -52876,7 +53170,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52907,8 +53201,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     35.816667,
-     4.503333,
+     35.4633333,
+     4.4433333,
      -59.11
     ],
     "rotation": [
@@ -52918,7 +53212,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52949,8 +53243,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     34.45,
-     5.5,
+     34.195,
+     5.44,
      -59.11
     ],
     "rotation": [
@@ -52960,7 +53254,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -52991,8 +53285,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     33.083333,
-     6.496667,
+     32.9266667,
+     6.4366667,
      -59.11
     ],
     "rotation": [
@@ -53002,7 +53296,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -53033,8 +53327,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     31.716667,
-     7.493333,
+     31.6583333,
+     7.4333333,
      -59.11
     ],
     "rotation": [
@@ -53044,7 +53338,7 @@
     ],
     "scale": [
      0.08,
-     1.16,
+     1.36,
      0.08
     ]
    },
@@ -53075,8 +53369,218 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     30.35,
-     8.49,
+     30.39,
+     8.43,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.08,
+     1.36,
+     0.08
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": false,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-handrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.195,
+     6.09,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-handrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.79,
+     9.08,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.07,
+     0.07
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-midrail",
+   "name": "Right Stair Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     34.195,
+     5.58,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     -0.6660273
+    ],
+    "scale": [
+     9.6784555,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-midrail",
+   "name": "Right Bridge Landing Guardrail",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.79,
+     8.57,
+     -59.11
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.2,
+     0.05,
+     0.05
+    ]
+   },
+   "color": "#b5a064",
+   "material": {
+    "type": "standard",
+    "roughness": 0.8,
+    "metalness": 0.15
+   },
+   "tags": [
+    "front-bridge-access"
+   ],
+   "layer": 0,
+   "collision": true,
+   "static": true,
+   "visible": true,
+   "locked": false,
+   "collapsed": false,
+   "prefabType": "",
+   "parameters": {},
+   "parametersJson": "{}",
+   "category": "geometry"
+  },
+  {
+   "id": "exterior-flank-access-right-rear-landing-post",
+   "name": "Right Bridge Landing Rail Post",
+   "type": "cube",
+   "parentId": "exterior-yard",
+   "transform": {
+    "position": [
+     29.735,
+     8.52,
      -59.11
     ],
     "rotation": [
@@ -53111,183 +53615,15 @@
    "category": "geometry"
   },
   {
-   "id": "exterior-flank-access-right-rear-handrail",
-   "name": "Right Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     34.45,
-     6.03,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     -0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-rear-landing-handrail",
-   "name": "Right Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     29.775,
-     9.02,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-rear-midrail",
-   "name": "Right Stair Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     34.45,
-     5.5,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     -0.6301
-    ],
-    "scale": [
-     10.148911,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-rear-landing-midrail",
-   "name": "Right Bridge Landing Guardrail",
-   "type": "cube",
-   "parentId": "exterior-yard",
-   "transform": {
-    "position": [
-     29.775,
-     8.49,
-     -59.11
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "scale": [
-     1.15,
-     0.1,
-     0.09
-    ]
-   },
-   "color": "#b5a064",
-   "material": {
-    "type": "standard",
-    "roughness": 0.8,
-    "metalness": 0.15
-   },
-   "tags": [
-    "front-bridge-access"
-   ],
-   "layer": 0,
-   "collision": true,
-   "static": true,
-   "visible": true,
-   "locked": false,
-   "collapsed": false,
-   "prefabType": "",
-   "parameters": {},
-   "parametersJson": "{}",
-   "category": "geometry"
-  },
-  {
-   "id": "exterior-flank-access-right-rear-landing-post",
+   "id": "exterior-flank-access-right-crosswalk-rear-post",
    "name": "Right Bridge Landing Rail Post",
    "type": "cube",
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     29.38,
-     8.49,
-     -59.11
+     38.0,
+     2.54,
+     -58.04
     ],
     "rotation": [
      0,
@@ -53327,9 +53663,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.94,
-     2.53,
-     -61.75
+     39.89,
+     2.54,
+     -61.96
     ],
     "rotation": [
      0,
@@ -53337,9 +53673,9 @@
      0
     ],
     "scale": [
-     0.1,
-     1.15,
-     0.1
+     0.08,
+     1.16,
+     0.08
     ]
    },
    "color": "#b5a064",
@@ -53369,8 +53705,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.94,
-     2.53,
+     39.89,
+     2.54,
      -60.0
     ],
     "rotation": [
@@ -53379,9 +53715,9 @@
      0
     ],
     "scale": [
-     0.1,
-     1.15,
-     0.1
+     0.08,
+     1.16,
+     0.08
     ]
    },
    "color": "#b5a064",
@@ -53411,9 +53747,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.94,
-     2.53,
-     -58.25
+     39.89,
+     2.54,
+     -58.04
     ],
     "rotation": [
      0,
@@ -53421,9 +53757,9 @@
      0
     ],
     "scale": [
-     0.1,
-     1.15,
-     0.1
+     0.08,
+     1.16,
+     0.08
     ]
    },
    "color": "#b5a064",
@@ -53453,8 +53789,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.94,
-     3.04,
+     39.89,
+     3.1,
      -60.0
     ],
     "rotation": [
@@ -53463,8 +53799,8 @@
      0
     ],
     "scale": [
-     0.1,
-     0.1,
+     0.07,
+     0.07,
      4.0
     ]
    },
@@ -53495,8 +53831,8 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.94,
-     2.51,
+     39.89,
+     2.59,
      -60.0
     ],
     "rotation": [
@@ -53505,8 +53841,8 @@
      0
     ],
     "scale": [
-     0.1,
-     0.1,
+     0.05,
+     0.05,
      4.0
     ]
    },
@@ -53537,9 +53873,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.59,
-     3.04,
-     -61.5
+     38.0,
+     3.1,
+     -61.445
     ],
     "rotation": [
      0,
@@ -53547,9 +53883,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.07,
+     0.07,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -53579,9 +53915,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.59,
-     2.51,
-     -61.5
+     38.0,
+     2.59,
+     -61.445
     ],
     "rotation": [
      0,
@@ -53589,9 +53925,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.05,
+     0.05,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -53621,9 +53957,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.59,
-     3.04,
-     -58.5
+     38.0,
+     3.1,
+     -58.555
     ],
     "rotation": [
      0,
@@ -53631,9 +53967,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.07,
+     0.07,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -53663,9 +53999,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.59,
-     2.51,
-     -58.5
+     38.0,
+     2.59,
+     -58.555
     ],
     "rotation": [
      0,
@@ -53673,9 +54009,9 @@
      0
     ],
     "scale": [
-     0.09,
-     0.1,
-     1.0
+     0.05,
+     0.05,
+     1.11
     ]
    },
    "color": "#b5a064",
@@ -53705,7 +54041,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.71,
+     38.16,
      0.86,
      -61.73
     ],
@@ -53747,7 +54083,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     38.71,
+     38.16,
      0.86,
      -58.27
     ],
@@ -53789,7 +54125,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.84,
+     39.84,
      0.86,
      -61.73
     ],
@@ -53831,7 +54167,7 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     40.84,
+     39.84,
      0.86,
      -58.27
     ],
@@ -53873,9 +54209,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     32.45,
-     3.07,
-     -60.79
+     32.9266667,
+     2.7088707,
+     -60.89
     ],
     "rotation": [
      0,
@@ -53884,7 +54220,7 @@
     ],
     "scale": [
      0.24,
-     6.14,
+     5.4177413,
      0.24
     ]
    },
@@ -53915,9 +54251,9 @@
    "parentId": "exterior-yard",
    "transform": {
     "position": [
-     32.45,
-     3.07,
-     -59.21
+     32.9266667,
+     2.7088707,
+     -59.11
     ],
     "rotation": [
      0,
@@ -53926,7 +54262,7 @@
     ],
     "scale": [
      0.24,
-     6.14,
+     5.4177413,
      0.24
     ]
    },
