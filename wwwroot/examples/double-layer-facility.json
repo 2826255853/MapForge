@@ -45177,11 +45177,11 @@
      "waves": [
       {
        "enabled": true,
-       "enemyCount": 3
+       "enemyCount": 8
       },
       {
        "enabled": true,
-       "enemyCount": 4
+       "enemyCount": 9
       },
       {
        "enabled": false,
@@ -45251,7 +45251,20 @@
      "entranceAltitude": 0,
      "laneId": "middle",
      "enemyPrefabId": "",
-     "waves": []
+     "waves": [
+      {
+       "enabled": true,
+       "enemyCount": 8
+      },
+      {
+       "enabled": true,
+       "enemyCount": 10
+      },
+      {
+       "enabled": true,
+       "enemyCount": 12
+      }
+     ]
     }
    }
   },
@@ -45318,11 +45331,11 @@
      "waves": [
       {
        "enabled": true,
-       "enemyCount": 3
+       "enemyCount": 8
       },
       {
        "enabled": true,
-       "enemyCount": 4
+       "enemyCount": 9
       },
       {
        "enabled": false,
@@ -45399,11 +45412,11 @@
       },
       {
        "enabled": true,
-       "enemyCount": 1
+       "enemyCount": 3
       },
       {
        "enabled": true,
-       "enemyCount": 2
+       "enemyCount": 5
       }
      ]
     }
@@ -45476,11 +45489,11 @@
       },
       {
        "enabled": true,
-       "enemyCount": 1
+       "enemyCount": 3
       },
       {
        "enabled": true,
-       "enemyCount": 2
+       "enemyCount": 5
       }
      ]
     }
@@ -45548,16 +45561,16 @@
      "enemyPrefabId": "",
      "waves": [
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       }
      ]
     }
@@ -45625,16 +45638,16 @@
      "enemyPrefabId": "",
      "waves": [
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       },
       {
        "enabled": false,
-       "enemyCount": 1
+       "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       }
      ]
     }
@@ -45706,12 +45719,12 @@
        "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       }
      ]
     }
@@ -45783,12 +45796,12 @@
        "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       },
       {
-       "enabled": true,
-       "enemyCount": 1
+       "enabled": false,
+       "enemyCount": 0
       }
      ]
     }
@@ -95010,7 +95023,7 @@
       },
       {
        "enabled": true,
-       "enemyCount": 2
+       "enemyCount": 5
       }
      ]
     }
@@ -96508,7 +96521,7 @@
       },
       {
        "enabled": true,
-       "enemyCount": 2
+       "enemyCount": 5
       }
      ]
     }
